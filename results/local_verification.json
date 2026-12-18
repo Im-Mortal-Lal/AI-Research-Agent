@@ -1,0 +1,79 @@
+{
+  "measured": true,
+  "written_at": "2026-12-18T13:06:27.835226+00:00",
+  "environment": {
+    "python": "3.12.3",
+    "paid_llm_keys_used": false,
+    "docker_available": false,
+    "docker_build": "not run; Docker was not available on the verification VM"
+  },
+  "pytest": {
+    "measured": true,
+    "passed": 41,
+    "failed": 0,
+    "command": "pytest"
+  },
+  "tools": {
+    "sql_query_track_count": 3503,
+    "sql_write_rejected": true,
+    "python_exec_2_plus_2": "4",
+    "python_exec_timeout": "python_exec timed out after 1 seconds",
+    "doc_search_citation_example": "sqlite_chinook.md#chunk-0",
+    "web_search_duckduckgo_ok": true
+  },
+  "eval_dry_run": {
+    "measured": true,
+    "schema_ok": true,
+    "n_tasks": 50
+  },
+  "mock_eval": {
+    "measured": true,
+    "note": "Mock LLM self-check, not a live gpt-4o-mini or Gemini score.",
+    "summary": {
+      "n_tasks": 50,
+      "task_success_rate": 1.0,
+      "tool_call_accuracy": 1.0,
+      "average_latency_s": 0.3025,
+      "estimated_token_cost_usd": 0.0,
+      "prompt_tokens": 753,
+      "completion_tokens": 17937,
+      "by_category": {
+        "web_search": {
+          "n": 10,
+          "task_success_rate": 1.0,
+          "tool_call_accuracy": 1.0
+        },
+        "sql_query": {
+          "n": 10,
+          "task_success_rate": 1.0,
+          "tool_call_accuracy": 1.0
+        },
+        "python_exec": {
+          "n": 10,
+          "task_success_rate": 1.0,
+          "tool_call_accuracy": 1.0
+        },
+        "doc_search": {
+          "n": 10,
+          "task_success_rate": 1.0,
+          "tool_call_accuracy": 1.0
+        },
+        "multi_tool": {
+          "n": 10,
+          "task_success_rate": 1.0,
+          "tool_call_accuracy": 1.0
+        }
+      }
+    }
+  },
+  "live_eval": {
+    "gpt-4o-mini": {
+      "measured": false,
+      "reason": "not yet measured; requires OPENAI_API_KEY"
+    },
+    "gemini": {
+      "measured": false,
+      "reason": "not yet measured; requires GEMINI_API_KEY"
+    }
+  }
+}

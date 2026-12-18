@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-agent"
+version = "0.1.0"
+description = "Multi-tool LLM research agent with LangGraph, FastAPI SSE, and HITL approval."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Koturu Lalit Mohan" }]
+dependencies = [
+  "langgraph>=1.0",
+  "langgraph-checkpoint-sqlite>=2.0",
+  "langchain-core>=0.3",
+  "langchain-openai>=0.3",
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.32",
+  "httpx>=0.27",
+  "pydantic>=2.0",
+  "pydantic-settings>=2.0",
+  "python-dotenv>=1.0",
+  "tavily-python>=0.5",
+  "ddgs>=9.0",
+  "faiss-cpu>=1.8",
+  "numpy>=1.26",
+  "scikit-learn>=1.4",
+  "sse-starlette>=2.0",
+  "aiosqlite>=0.20",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.24"]
+embeddings = ["sentence-transformers>=3.0"]
+
+[project.scripts]
+research-agent = "research_agent.cli:main"
+research-agent-api = "research_agent.api:run"
+research-agent-eval = "research_agent.eval:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+research_agent = ["py.typed"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["src"]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

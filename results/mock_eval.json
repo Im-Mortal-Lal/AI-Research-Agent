@@ -1,0 +1,757 @@
+{
+  "measured": true,
+  "mode": "mock",
+  "model": "mock",
+  "note": "Mock LLM self-check. These figures are not live gpt-4o-mini or Gemini scores.",
+  "summary": {
+    "n_tasks": 50,
+    "task_success_rate": 1.0,
+    "tool_call_accuracy": 1.0,
+    "average_latency_s": 0.3025,
+    "estimated_token_cost_usd": 0.0,
+    "prompt_tokens": 753,
+    "completion_tokens": 17937,
+    "by_category": {
+      "web_search": {
+        "n": 10,
+        "task_success_rate": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "sql_query": {
+        "n": 10,
+        "task_success_rate": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "python_exec": {
+        "n": 10,
+        "task_success_rate": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "doc_search": {
+        "n": 10,
+        "task_success_rate": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "multi_tool": {
+        "n": 10,
+        "task_success_rate": 1.0,
+        "tool_call_accuracy": 1.0
+      }
+    }
+  },
+  "tasks": [
+    {
+      "id": "web_01",
+      "category": "web_search",
+      "latency_s": 0.9336,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task web_01. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"Python (programming language) - Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Python_(programming_language)\", \"snippet\": \"Python supports multiple programming paradigms but with an emphasis on object-oriented programming and dynamic typing. Guido van Rossum began working on Python in the late 1980s as a successor to the ABC programming language. Python 3.0, released in 2008, was a major revision and not completely backward-compatible with earlier versions.\", \"source\": \"duckduckgo\"}, {\"title\": \"Welcome to Python.org\", \"url\": \"https://www.python.org/\", \"snippet\": \"The Python Software Foundation (PSF) is the charity (run by humans!) supporting the Python community and protecting the Python programming language. Help the PSF keep Python free, forever, for everyone.\", \"source\": \"duckduckgo\"}, {\"title\": \"Download Python | Python.orgThe Python Tutorial \u2014 Python 3.15.3 documentationPython 3.15 documentationAbout the Python Web Site | Python.orgPython (programming language) - WikipediaPython Developer's Guide | Python.org\", \"url\": \"https://www.python.org/downloads/\", \"snippet\": \"Source and binary executables are signed by the release manager or binary builder using theirOpenPGP key. Release files for currently supported releases are signed by the following: 1. Thomas Wouters (3.12.x and 3.13.x source files and tags) (key id: A821E680E5FA6305) 2. Pablo Galindo Salgado (3.10.x and 3.11.x source files and tags) (key id: 64E62... See full list on python.org (Updated for Azure Trusted Signing, which applies for all releases chronologically from 3.14.0a1) The Windows installers and all binaries produced as part of each Python release are signed using an Authenticode signing certificate issued to the Python Software Foundation. This can be verified by viewing the properties of any executable file, lookin... See full list on python.org Installer packages for Python on macOS downloadable from python.org are signed withwith an Apple Developer ID Installer certificate. 1. As of Python 3.11.4 and 3.12.0b1 (2023-05-23), release installer packages are signed with certificates issued to the Python Software Foundation (Apple Developer ID BMM5U3QVKW)). 2. Installer packages for previous r... See full list on python.org See full list on python.org 1 day ago \u00b7 Python is an easy to learn, powerful programming language. It has efficient high-level data structures and a simple but effective approach to object-oriented programming. Python\u2019s elegant syntax an... 1 day ago \u00b7 Welcome! This is the official documentation for Python 3.15.3. Documentation sections: What's new in Python 3.15? Or all \\\"What's new\\\" documents since Python 2.0 Tutorial Start here: a tour of Python's syntax and features Built-ins reference Built-in functions and classes Library reference Standard library modules Language reference Syntax and ... The official home of the Python Programming Language Python supports multiple programming paradigms but with an emphasis on object-oriented programming and dynamic typing. Guido van Rossum began working on Python in the late 1980s as a successor to the ABC programming language. Python 3.0, released in 2008, was a major revision and not completely backward-compatible with earlier versions. The official home of the Python Programming Language\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}",
+      "interrupted": false,
+      "prompt_tokens": 16,
+      "completion_tokens": 781
+    },
+    {
+      "id": "web_02",
+      "category": "web_search",
+      "latency_s": 1.3932,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task web_02. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"Download Python | Python.orgReleases \u00b7 python/cpython \u00b7 GitHubWhat\u2019s new in Python 3.15 \u2014 Python 3.15.3 documentationStatus of Python versionsCPython - NuGet GalleryWhat\u2019s New In Python 3.12 \u2014 Python 3.15.3 documentation\", \"url\": \"https://www.python.org/downloads/\", \"snippet\": \"Source and binary executables are signed by the release manager or binary builder using theirOpenPGP key. Release files for currently supported releases are signed by the following: 1. Thomas Wouters (3.12.x and 3.13.x source files and tags) (key id: A821E680E5FA6305) 2. Pablo Galindo Salgado (3.10.x and 3.11.x source files and tags) (key id: 64E62... See full list on python.org (Updated for Azure Trusted Signing, which applies for all releases chronologically from 3.14.0a1) The Windows installers and all binaries produced as part of each Python release are signed using an Authenticode signing certificate issued to the Python Software Foundation. This can be verified by viewing the properties of any executable file, lookin... See full list on python.org Installer packages for Python on macOS downloadable from python.org are signed withwith an Apple Developer ID Installer certificate. 1. As of Python 3.11.4 and 3.12.0b1 (2023-05-23), release installer packages are signed with certificates issued to the Python Software Foundation (Apple Developer ID BMM5U3QVKW)). 2. Installer packages for previous r... See full list on python.org See full list on python.org The Python programming language. Contribute to python/cpython development by creating an account on GitHub. Summary \u2013 Release highlights \u00b6 Python 3.15 is the latest stable release of the Python programming language, with a mix of changes to the language, the implementation, and the standard library. The biggest changes include lazy imports, frozendict and sentinel builtins, UTF-8 as the default encoding, unpacking in comprehensions, and a stable ABI for free-threaded builds. The library changes ... May 27, 2026 \u00b7 Status of Python versions \u00b6 The main branch is currently the future Python 3.16, and is the only branch that accepts new features. The latest release for each Python version can be found on the download page. CPython python by: CPython 26,595,028 total downloads last updated 2 days ago Latest version: 3.16.0-a3 (prerelease) python 3 days ago \u00b7 Summary \u2013 Release highlights \u00b6 Python 3.12 is a stable release of the Python programming language, with a mix of changes to the language and the standard library. The library changes focus on cleaning up deprecated APIs, usability, and correctness. Of note, the distutils package has been removed from the standard library.\", \"source\": \"duckduckgo\"}, {\"title\": \"Releases \u00b7 python/cpython \u00b7 GitHub\", \"url\": \"https://github.com/python/cpython/releases\", \"snippet\": \"The Python programming language. Contribute to python/cpython development by creating an account on GitHub.\", \"source\": \"duckduckgo\"}, {\"title\": \"CPython - NuGet Gallery\", \"url\": \"https://www.nuget.org/profiles/CPython\", \"snippet\": \"CPython python by: CPython 26,595,028 total downloads last updated 2 days ago Latest version: 3.16.0-a3 (prerelease) python\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}",
+      "interrupted": false,
+      "prompt_tokens": 13,
+      "completion_tokens": 804
+    },
+    {
+      "id": "web_03",
+      "category": "web_search",
+      "latency_s": 0.6277,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task web_03. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"LangGraph: Agent Orchestration Framework for Reliable AI Agents\", \"url\": \"https://www.langchain.com/langgraph\", \"snippet\": \"Control agent workflows with LangGraph: durable execution, memory, streaming, and human-in-the-loop.\", \"source\": \"duckduckgo\"}, {\"title\": \"GitHub - langchain-ai/langgraph: Build resilient agents.Workflows and agents - Docs by LangChainlanggraph_supervisor | LangChain ReferenceLangGraph Tutorial: Build Stateful AI Agents in PythonUse LangGraph with the Agent Service - Microsoft Foundry\", \"url\": \"https://github.com/langchain-ai/langgraph\", \"snippet\": \"Here we will go over an example of creating a simple agent that uses chat models and function calling. This agent will represent all its state as a list of messages. We will need to install some LangChain packages, as well as Tavily to use as an example tool. We also need to export some environment variables for OpenAI and Tavily API access. Optionally, we can set up LangSmith for best-in-class observability. See full list on github.com Streaming Node Output One of the benefits of using LangGraph is that it is easy to stream output as it's produced by each node. Streaming LLM Tokens You can also access the LLM tokens as they are produced by each node. In this case only the \\\"agent\\\" node produces LLM tokens. In order for this to work properly, you must be using an LLM that supports streaming as well as have set it when constructing the LLM (e.g. ChatOpenAI(model=\\\"gpt-3.5-turbo-1106\\\", streaming=True)) See full list on github.com When should you use this versus LangChain Expression Language? If you need cycles. See full list on github.com ChatAgentExecutor: with function calling This agent executor takes a list of messages as input and outputs a list of messages. All agent state is represented as a list of messages. This specifically uses OpenAI function calling. This is recommended agent executor for newer chat based models that support function calling. \u2022Getting Started Notebook: Walks through creating this type of executor from scratch \u2022High Level Entrypoint: Walks through how to use the high level entrypoint for the chat agent executor.Modifications We also have a lot of examples highlighting how to slightly modify the base chat agent executor. These all build off the getting started notebook so it is recommended you start with that first. \u2022Human-in-the-loop: How to add a human-in-the-loop component \u2022Force calling a tool first: How to always call a specific tool first \u2022Respond in a specific format: How to force the agent to respond in a specific format \u2022Dynamically returning tool output directly: How to dynamically let the agent choose whether to return the result of a tool directly to the user \u2022Managing agent steps: How to more explicitly manage intermediate steps that an agent takes AgentExecutor This agent executor uses existing LangChain agents. \u2022Getting Started Notebook: Walks through creating this type of executor from scratch \u2022High Level Entrypoint: Walks through how to use the high level entrypoint for the chat agent executor.Modifications We also have a lot of examples highlighting how to slightly modify the base chat agent executor. These all build off the getting started notebook so it is recommended you start with that first. \u2022Human-in-the-loop: How to add a human-in-the-loop component \u2022Force calling a tool first: How to always call a specific tool first \u2022Managing agent steps: How to more explicitly manage intermediate steps that an agent takes Async If you are running LangGraph in async workflows, you may want to create the nodes to be async by default. For a walkthrough on how to do that, see this documentation See full list on github.com This guide reviews common workflow and agent patterns. Workflows have predetermined code paths and are designed to operate in a certain order. Agents are dynamic and define their own processes and tool usage. LangGraph offers several benefits when building agents and workflows, including persistence, streaming, and support for debugging as well as deployment. \ud83e\udd16 LangGraph Multi-Agent Supervisor Note: We now recommend using the supervisor pattern directly via tools rather than this library for most use cases. The tool-calling approach gives you more control over context engineering and is the recommended pattern in the LangChain multi-agent guide. See our supervisor tutorial for a step-by-step guide. Jul 13, 2026 \u00b7 Learn LangGraph in Python with hands-on examples and build stateful, multi-agent AI agents that manage memory, cycles, and complex LLM workflows. Dec 2, 2026 \u00b7 Learn how to use LangGraph and LangChain with Foundry Agent Service to create agents, add tools, require approvals, and trace workflows.\", \"source\": \"duckduckgo\"}, {\"title\": \"Workflows and agents - Docs by LangChain\", \"url\": \"https://docs.langchain.com/oss/python/langgraph/workflows-agents\", \"snippet\": \"This guide reviews common workflow and agent patterns. Workflows have predetermined code paths and are designed to operate in a certain order. Agents are dynamic and define their own processes and tool usage. LangGraph offers several benefits when building agents and workflows, including persistence, streaming, and support for debugging as well as deployment.\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}",
+      "interrupted": false,
+      "prompt_tokens": 12,
+      "completion_tokens": 1137
+    },
+    {
+      "id": "web_04",
+      "category": "web_search",
+      "latency_s": 0.3391,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task web_04. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"FastAPI - FastAPI\", \"url\": \"/go/v1/AXhKGa0kzmrPayUvuAF3t3lvYCBG9N1UjVK90z6lgCjlWl9M9E1BjQDbUq5sNLOMwSiH09CuvDK1UiW31qQDZOZpQAeXP511hryjolnlLrgMQOfEdvqZ8uhkygW6ZuVpIBu8CSDg1arjPynBYK4E8RRqwVO3DUXwbYYqDwxsz_Ow5vI6LxBI6X27rxA5EWEK\", \"snippet\": \"FastAPI framework, high performance, easy to learn, fast to code, ready for production\", \"source\": \"duckduckgo\"}, {\"title\": \"fastapi/docs/en/docs/index.md at master \u00b7 fastapi/fastapi \u00b7 GitHub\", \"url\": \"/go/v1/AXhKGa0kzmrPayUvuAF3t3lvYCBG9N1UjVK90z6lgQIxqg10BBGzXmDG92-RH-HalcTEVBuPQhV4L9_y_9-rJYK41Sx0KaWUJndwrngGhSNXLLX_s2M_cRLPdUEGDzfy8CSPDByFZog-ZVgMxeruie2ZsBZQRycq1_n9wGrLgs6-jGYtGPK8x0z4krMNpQcgH0fap11wqVuL3eZcJ4zscxW37Y3rtZWAIgUtU8NCr36XAta21iEG\", \"snippet\": \"FastAPI is a modern, fast (high-performance), web framework for building APIs with Python based on standard Python type hints.\", \"source\": \"duckduckgo\"}, {\"title\": \"FastAPI documentation \u2014 DevDocs\", \"url\": \"/go/v1/AXhKGa0kzmrPayUvuAF3t3lvYCBG9N1UjVK90z6lgp5XiVWYxfu45se7FW04k4QotDhIlkLZwMRUjwItgPTgPxQIgZIQ9wsMrqFAf5zLuyemR3QEXUK0jg39EdmG5MJ45XY40fr9MIHc-ZbiVSaDJC_t16JmDDNLqmxJ4G9oDLI7Kdv0kOya0X4-wwKDDw\", \"snippet\": \"Use the official FastAPI skill for your installed version. Install it from your project directory: ... See Develop with AI. ...\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 669
+    },
+    {
+      "id": "web_05",
+      "category": "web_search",
+      "latency_s": 1.3869,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task web_05. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"SQLite - Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/SQLite\", \"snippet\": \"SQLite began as a Tcl extension. [13] In August 2000, version 1.0 of SQLite was released, with storage based on gdbm (GNU Database Manager). In September 2001, SQLite 2.0 replaced gdbm with a custom B-tree implementation, [a] adding transaction capability.\", \"source\": \"duckduckgo\"}, {\"title\": \"Introduction to SQLite - GeeksforGeeks\", \"url\": \"https://www.geeksforgeeks.org/sql/introduction-to-sqlite/\", \"snippet\": \"Jul 11, 2025 \u00b7 What is SQLite? SQLite is a lightweight, serverless, self-contained, and highly reliable SQL database engine. It is widely used due to its simplicity, ease of setup and zero-configuration nature. SQLite is an in-process library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine.\", \"source\": \"duckduckgo\"}, {\"title\": \"SQLite Home Page\", \"url\": \"https://sqlite.org/\", \"snippet\": \"SQLite is a C-language library that implements a small, fast, self-contained, high-reliability, full-featured, SQL database engine. SQLite is the most used database engine in the world. SQLite is built into all mobile phones and most computers and comes bundled inside countless other applications that people use every day. More Information...\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}",
+      "interrupted": false,
+      "prompt_tokens": 8,
+      "completion_tokens": 356
+    },
+    {
+      "id": "web_06",
+      "category": "web_search",
+      "latency_s": 1.1845,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task web_06. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"GitHub - facebookresearch/faiss: A library for efficient ...\", \"url\": \"https://github.com/facebookresearch/faiss\", \"snippet\": \"Faiss is a library for efficient similarity search and clustering of dense vectors. It contains algorithms that search in sets of vectors of any size, up to ones that possibly do not fit in RAM. It also contains supporting code for evaluation and parameter tuning. For clustering, Faiss includes e-means, a replacement for k-means that reaches a lower loss in about one tenth of the epochs (and ...\", \"source\": \"duckduckgo\"}, {\"title\": \"Faiss - AI at Meta\", \"url\": \"https://ai.meta.com/tools/faiss/\", \"snippet\": \"Faiss (Facebook AI Similarity Search) is a library that allows developers to quickly search for embeddings of multimedia documents that are similar to each other. It solves limitations of traditional query search engines that are optimized for hash-based searches, and provides more scalable similarity search functions.\", \"source\": \"duckduckgo\"}, {\"title\": \"Welcome to Faiss Documentation\", \"url\": \"https://faiss.ai/\", \"snippet\": \"Faiss Faiss is a library for efficient similarity search and clustering of dense vectors. It contains algorithms that search in sets of vectors of any size, up to ones that possibly do not fit in RAM. It also contains supporting code for evaluation and parameter tuning. Faiss is written in C++ with complete wrappers for Python.\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 355
+    },
+    {
+      "id": "web_07",
+      "category": "web_search",
+      "latency_s": 0.3265,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task web_07. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"GitHub - lerocha/chinook-database: Sample database for SQL Server, Oracle, MySQL, PostgreSQL, SQLite, DB2 \u00b7 GitHub\", \"url\": \"/go/v1/AQge_qgZucSvayUvuAGYUbN6WT-pzAfzhI8C2WOigOFj92Skym5Ie_2wCLPyLRTjjI9qrBU06HvYc2XEEFUptb2CAIEstF6Lccpcz3B41enXp25tOofYqjnoRA04GvbDplLGg00C84BuXGBnUS5IhOLmP7sHiMrBgz8yj6iydIWNxLv21sdM6oP5jpJ8YSm7iYHk4fASbZFfbTEFmAQ\", \"snippet\": \"Sample database for SQL Server, Oracle, MySQL, PostgreSQL, SQLite, DB2 - lerocha/chinook-database\", \"source\": \"duckduckgo\"}, {\"title\": \"SQLite Sample Database And Its Diagram (in PDF format)\", \"url\": \"/go/v1/AQge_qgZucSvayUvuAGYUbN6WT-pzAfzhI8C2WOigec_COmedCIhuKJ-db__66BvgI9qli3gYBwpATX3svPilZ4hpIxKLsYm3a6pGD3WabbiEKljRVMpmYQ_GnBpRhDdTrIGI9Jj4uWzTYibpo6i-ASejlXXAmUnVKI6gIye3NxsT8067rOYI4jm0DWdOCgoaK7kASulHe6jHo57JDwZYbAwkzauKfRgAg\", \"snippet\": \"October 26, 2024 - We provide an SQLite sample database named Chinook, which is good for practicing with SQLite\", \"source\": \"duckduckgo\"}, {\"title\": \"2 Sample Databases for SQLite\", \"url\": \"/go/v1/AQge_qgZucSvayUvuAGYUbN6WT-pzAfzhI8C2WOignZ_fQLGDpvyN7fgMd9Oe0GEx4a4h258xFKcJFWYX5cj1g8AzxrZMQ7Fzx_EeNXe5Tk2-u6cnV9pkaMYa3c2w7Q6r-cXdSY5v9qZNpIe83BAf_no-ALh9ZJ_ACZAzmStfVmRzBH-7kmocevDpuXpp2nMeyNXmUBXoM6VWEHFGLpkfUcA-Qo\", \"snippet\": \"April 10, 2020 - The Chinook database is available on GitHub. It\u2019s available for various DBMSs including MySQL, SQL Server, PostgreSQL, Oracle, DB2, and of course, SQLite.\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 715
+    },
+    {
+      "id": "web_08",
+      "category": "web_search",
+      "latency_s": 1.6082,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task web_08. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"GPT-4o mini Model | OpenAI API\", \"url\": \"https://developers.openai.com/api/docs/models/gpt-4o-mini\", \"snippet\": \"Fast, affordable small model for focused tasks Compare Try in Playground\", \"source\": \"duckduckgo\"}, {\"title\": \"GPT\u20114o mini: advancing cost-efficient intelligence - OpenAI\", \"url\": \"https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/\", \"snippet\": \"Jul 18, 2024 \u00b7 OpenAI is committed to making intelligence as broadly accessible as possible. Today, we're announcing GPT\u20114o mini, our most cost-efficient small model. We expect GPT\u20114o mini will significantly expand the range of applications built with AI by making intelligence much more affordable.\", \"source\": \"duckduckgo\"}, {\"title\": \"Retiring GPT\u20114o, GPT\u20114.1, GPT\u20114.1 mini, and ... - OpenAI\", \"url\": \"https://openai.com/index/retiring-gpt-4o-and-older-models/\", \"snippet\": \"Jan 29, 2026 \u00b7 On February 13, 2026, alongside the previously announced retirement of GPT\u20115 (Instant and Thinking), we will retire GPT\u20114o, GPT\u20114.1, GPT\u20114.1 mini, and OpenAI o4-mini from ChatGPT. In the API, there are no changes at this time. While this announcement applies to several older models, GPT\u20114o deserves special context.\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 391
+    },
+    {
+      "id": "web_09",
+      "category": "web_search",
+      "latency_s": 1.493,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task web_09. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"DuckDuckGo - Protection. Privacy. Peace of mind.\", \"url\": \"https://duckduckgo.com/\", \"snippet\": \"At DuckDuckGo, we believe the best way to protect your personal information from hackers, scammers, and privacy-invasive companies is to stop it from being collected at all. That's why millions of people choose DuckDuckGo over Chrome and other browsers to search and browse online. Our built-in search engine is like Google but never tracks your searches, and our browser blocks ads, trackers ...\", \"source\": \"duckduckgo\"}, {\"title\": \"DuckDuckGo No-AI: Private Search Without AI\", \"url\": \"https://noai.duckduckgo.com/\", \"snippet\": \"DuckDuckGo private search with all AI features turned off. The classic results you expect. Always private.\", \"source\": \"duckduckgo\"}, {\"title\": \"Is DuckDuckGo safe? See the pros and cons - Norton\u2122\", \"url\": \"https://us.norton.com/blog/privacy-tips/is-duckduckgo-safe\", \"snippet\": \"May 5, 2026 \u00b7 DuckDuckGo is generally considered a safe search engine and is known for not storing search history or building personal data profiles. However, it shouldn\u2019t be the only privacy tool in your arsenal. Learn more about DuckDuckGo\u2019s safety features, its pros and cons, and how using it with a privacy-focused browser can give you even greater control over the data you share.\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 372
+    },
+    {
+      "id": "web_10",
+      "category": "web_search",
+      "latency_s": 0.8299,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task web_10. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"Tavily\", \"url\": \"/go/v1/AarYGPHqY_L7ayUvuAF4NQF-ImEDGm4bcqNSyJQIgDsVp9GCzATub2fbL8Ss_D1am1KhJyh6usI4JJKrU3ff2is0Op0-NM_ThspY5ODle3kOusmzgG2SPsuCq0zXZxxN18gFIVnfFm-cwDdY82KzLj8Oxnpw0QcSQh1D3WRTQ4cKrZ5NauKvmW4M\", \"snippet\": \"Tavily is the real\u2011time search engine built for AI agents scaling from prototype to production.\", \"source\": \"duckduckgo\"}, {\"title\": \"Tavily AI \u00b7 GitHub\", \"url\": \"/go/v1/AarYGPHqY_L7ayUvuAF4NQF-ImEDGm4bcqNSyJQIgdPDtLVCkMkjexUMhB1RTVpyOc3ofPMCgsz1zZ1kX3cxC2cAENZEty7AyArPkBytpV1Uc3qkII7bDWHUZvNBrACa_ke-nq-VudkHoJz7lvRbXT1OW4GK8GIAWTvggrCJMS9Mxd2QAwC1MTe7-KuJ6QU\", \"snippet\": \"Tavily Search API is a search engine optimized for LLMs and RAG, aimed at efficient, quick and persistent search results - Tavily AI\", \"source\": \"duckduckgo\"}, {\"title\": \"Tavily Search - Tavily Docs\", \"url\": \"/go/v1/AarYGPHqY_L7ayUvuAF4NQF-ImEDGm4bcqNSyJQIgkI8Hb84KBwo3RjV-KuXc50tfdcoq9JZ_OnkX8SYPIrVtzQAEssb-Gla3OWJNJtFAE5vAr8CDgt8bBC2SeqVwKfb2rzv5m1VBJGRfhEPzuxGhXKHSrebmIQxQKWeGjHeeNYoWlxoxjZ8rhk3zTs2ahFP6Zr_H57eGpDb6vMxwpIe-Od3_tKmGb_N56tsZfzqSH2hnzqtywA\", \"snippet\": \"2 weeks ago - Parameters for the Tavily Search request. The search query to execute with Tavily.\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 661
+    },
+    {
+      "id": "sql_01",
+      "category": "sql_query",
+      "latency_s": 0.0065,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task sql_01. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"n\"], \"rows\": [[3503]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 52
+    },
+    {
+      "id": "sql_02",
+      "category": "sql_query",
+      "latency_s": 0.0054,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task sql_02. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"n\"], \"rows\": [[2]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 12,
+      "completion_tokens": 51
+    },
+    {
+      "id": "sql_03",
+      "category": "sql_query",
+      "latency_s": 0.0073,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task sql_03. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"Name\", \"n\"], \"rows\": [[\"Rock\", 1297]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 58
+    },
+    {
+      "id": "sql_04",
+      "category": "sql_query",
+      "latency_s": 0.0054,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task sql_04. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"n\"], \"rows\": [[13]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 51
+    },
+    {
+      "id": "sql_05",
+      "category": "sql_query",
+      "latency_s": 0.0055,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task sql_05. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"FirstName\", \"LastName\", \"spend\"], \"rows\": [[\"Helena\", \"Hol\u00fd\", 49.62]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 68
+    },
+    {
+      "id": "sql_06",
+      "category": "sql_query",
+      "latency_s": 0.0055,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task sql_06. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"n\"], \"rows\": [[213]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 51
+    },
+    {
+      "id": "sql_07",
+      "category": "sql_query",
+      "latency_s": 0.0054,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task sql_07. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"total\"], \"rows\": [[303.96]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 13,
+      "completion_tokens": 53
+    },
+    {
+      "id": "sql_08",
+      "category": "sql_query",
+      "latency_s": 0.0052,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task sql_08. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"Title\"], \"rows\": [[\"Sales Support Agent\"]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 54
+    },
+    {
+      "id": "sql_09",
+      "category": "sql_query",
+      "latency_s": 0.0058,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task sql_09. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"Name\", \"Milliseconds\"], \"rows\": [[\"Occupation / Precipice\", 5286953]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 64
+    },
+    {
+      "id": "sql_10",
+      "category": "sql_query",
+      "latency_s": 0.0055,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task sql_10. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"total\"], \"rows\": [[2328.6]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 54
+    },
+    {
+      "id": "py_01",
+      "category": "python_exec",
+      "latency_s": 0.0375,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task py_01. Tool results:\npython_exec: {\"ok\": true, \"stdout\": \"3628800\\n\", \"stderr\": \"\", \"result\": 3628800, \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 53
+    },
+    {
+      "id": "py_02",
+      "category": "python_exec",
+      "latency_s": 0.0333,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task py_02. Tool results:\npython_exec: {\"ok\": true, \"stdout\": \"6765\\n\", \"stderr\": \"\", \"result\": 6765, \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 24,
+      "completion_tokens": 51
+    },
+    {
+      "id": "py_03",
+      "category": "python_exec",
+      "latency_s": 0.0982,
+      "tools_called": [
+        "python_exec",
+        "python_exec",
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task py_03. Tool results:\npython_exec: {\"ok\": false, \"stdout\": \"\", \"stderr\": \"\", \"result\": null, \"truncated\": false, \"empty\": false, \"error\": \"Traceback (most recent call last):\\n  File \\\"/agent/repos/tmp-703e8aa2270f6391/src/research_agent/tools/sandbox_runner.py\\\", line 210, in run_snippet\\n    exec(compiled, globals_dict, globals_dict)  # noqa: S102\\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"<sandbox>\\\", line 1, in <module>\\n  File \\\"/agent/repos/tmp-703e8aa2270f6391/src/research_agent/tools/sandbox_runner.py\\\", line 99, in _safe_import\\n    return _REAL_IMPORT(name, globals, locals, fromlist, level)\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3.12/statistics.py\\\", line 132, in <module>\\n    import random\\n  File \\\"/usr/lib/python3.12/random.py\\\", line 64, in <module>\\n    import _random\\n  File \\\"/agent/repos/tmp-703e8aa2270f6391/src/research_agent/tools/sandbox_runner.py\\\", line 78, in find_spec\\n    raise ImportError(f\\\"import of {fullname!r} is not allowed in the sandbox\\\")\\nImportError: import of '_random' is not allowed in the sandbox\\n\"}\npython_exec: {\"ok\": false, \"stdout\": \"\", \"stderr\": \"\", \"result\": null, \"truncated\": false, \"empty\": false, \"error\": \"Traceback (most recent call last):\\n  File \\\"/agent/repos/tmp-703e8aa2270f6391/src/research_agent/tools/sandbox_runner.py\\\", line 210, in run_snippet\\n    exec(compiled, globals_dict, globals_dict)  # noqa: S102\\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"<sandbox>\\\", line 1, in <module>\\n  File \\\"/agent/repos/tmp-703e8aa2270f6391/src/research_agent/tools/sandbox_runner.py\\\", line 99, in _safe_import\\n    return _REAL_IMPORT(name, globals, locals, fromlist, level)\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3.12/statistics.py\\\", line 132, in <module>\\n    import random\\n  File \\\"/usr/lib/python3.12/random.py\\\", line 64, in <module>\\n    import _random\\n  File \\\"/agent/repos/tmp-703e8aa2270f6391/src/research_agent/tools/sandbox_runner.py\\\", line 78, in find_spec\\n    raise ImportError(f\\\"import of {fullname!r} is not allowed in the sandbox\\\")\\nImportError: import of '_random' is not allowed in the sandbox\\n\"}\npython_exec: {\"ok\": false, \"stdout\": \"\", \"stderr\": \"\", \"result\": null, \"truncated\": false, \"empty\": false, \"error\": \"Traceback (most recent call last):\\n  File \\\"/agent/repos/tmp-703e8aa2270f6391/src/research_agent/tools/sandbox_runner.py\\\", line 210, in run_snippet\\n    exec(compiled, globals_dict, globals_dict)  # noqa: S102\\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"<sandbox>\\\", line 1, in <module>\\n  File \\\"/agent/repos/tmp-703e8aa2270f6391/src/research_agent/tools/sandbox_runner.py\\\", line 99, in _safe_import\\n    return _REAL_IMPORT(name, globals, locals, fromlist, level)\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3.12/statistics.py\\\", line 132, in <module>\\n    import random\\n  File \\\"/usr/lib/python3.12/random.py\\\", line 64, in <module>\\n    import _random\\n  File \\\"/agent/repos/tmp-703e8aa2270f6391/src/research_agent/tools/sandbox_runner.py\\\", line 78, in find_spec\\n    raise ImportError(f\\\"import of {fullname!r} is not allowed in the sandbox\\\")\\nImportError: import of '_random' is not allowed in the sandbox\\n\"}",
+      "interrupted": false,
+      "prompt_tokens": 22,
+      "completion_tokens": 983
+    },
+    {
+      "id": "py_04",
+      "category": "python_exec",
+      "latency_s": 0.0345,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task py_04. Tool results:\npython_exec: {\"ok\": true, \"stdout\": \"tnega-hcraeser\\n\", \"stderr\": \"\", \"result\": \"tnega-hcraeser\", \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 9,
+      "completion_tokens": 61
+    },
+    {
+      "id": "py_05",
+      "category": "python_exec",
+      "latency_s": 0.0323,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task py_05. Tool results:\npython_exec: {\"ok\": true, \"stdout\": \"2\\n\", \"stderr\": \"\", \"result\": 2, \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 12,
+      "completion_tokens": 49
+    },
+    {
+      "id": "py_06",
+      "category": "python_exec",
+      "latency_s": 0.0316,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task py_06. Tool results:\npython_exec: {\"ok\": true, \"stdout\": \"65536\\n\", \"stderr\": \"\", \"result\": 65536, \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 13,
+      "completion_tokens": 51
+    },
+    {
+      "id": "py_07",
+      "category": "python_exec",
+      "latency_s": 0.0314,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task py_07. Tool results:\npython_exec: {\"ok\": true, \"stdout\": \"[1, 4, 7, 9]\\n\", \"stderr\": \"\", \"result\": [1, 4, 7, 9], \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 23,
+      "completion_tokens": 68
+    },
+    {
+      "id": "py_08",
+      "category": "python_exec",
+      "latency_s": 0.0312,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task py_08. Tool results:\npython_exec: {\"ok\": true, \"stdout\": \"6\\n\", \"stderr\": \"\", \"result\": 6, \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 49
+    },
+    {
+      "id": "py_09",
+      "category": "python_exec",
+      "latency_s": 0.0349,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task py_09. Tool results:\npython_exec: {\"ok\": true, \"stdout\": \"0xff\\n\", \"stderr\": \"\", \"result\": \"0xff\", \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 9,
+      "completion_tokens": 51
+    },
+    {
+      "id": "py_10",
+      "category": "python_exec",
+      "latency_s": 0.0325,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task py_10. Tool results:\npython_exec: {\"ok\": true, \"stdout\": \"385\\n\", \"stderr\": \"\", \"result\": 385, \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 17,
+      "completion_tokens": 49
+    },
+    {
+      "id": "doc_01",
+      "category": "doc_search",
+      "latency_s": 0.0194,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task doc_01. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"rag_overview.md\", \"chunk_id\": 0, \"score\": 0.955204427242279, \"text\": \"# Retrieval-augmented generation in this project\\n\\nThe research agent answers some questions from a small local corpus instead of\\nthe public web. Documents live under `data/docs/` and are split into overlapping\\npassages before they are indexed.\\n\\nThe sample corpus uses a default chunk size of 480 characters with 80 characters\\nof overlap. Each retrieved passage keeps its source filename so the final answer\\ncan cite where a claim came from.\\n\\nRetrieval is a tool, not a hidden prep\", \"citation\": \"rag_overview.md#chunk-0\"}, {\"source\": \"faiss_notes.md\", \"chunk_id\": 0, \"score\": 0.25025859475135803, \"text\": \"# FAISS indexing notes\\n\\nThis project indexes documents with FAISS IndexFlatIP over L2-normalized\\nvectors, which is equivalent to cosine similarity. The index is exact: every\\nquery vector is compared with every stored chunk. That is acceptable because\\nthe bundled corpus is small.\\n\\nThe default embedding path does not call a paid API. Chunks are vectorized with\\nTF-IDF, then reduced with TruncatedSVD. Vectors are L2-normalized before they\\nare added to the FAISS index.\\n\\nIf `senten\", \"citation\": \"faiss_notes.md#chunk-0\"}, {\"source\": \"embeddings.md\", \"chunk_id\": 0, \"score\": 0.11037932336330414, \"text\": \"# Local embeddings\\n\\nOffline retrieval defaults to TF-IDF vectors reduced with TruncatedSVD using\\nrandom_state=0. The same corpus and the same query always produce the same\\nranking, which keeps unit tests stable.\\n\\nThe vector width after SVD is 64 when the corpus is large enough. Very small\\ncorpora fall back to the raw TF-IDF width. All vectors are L2-normalized\\nbefore FAISS indexing.\\n\\nPaid embedding APIs are not required. The retriever can be rebuilt at process\\nstart from the\", \"citation\": \"embeddings.md#chunk-0\"}, {\"source\": \"langgraph_agent.md\", \"chunk_id\": 1, \"score\": 0.07345530390739441, \"text\": \"eckpoint. Production uses a SQLite\\ncheckpointer. Tests use an in-memory saver.\\n\\nA hard `max_steps` guard stops the loop if the model keeps calling tools. The\\ndefault limit is 12 agent turns per user message.\", \"citation\": \"langgraph_agent.md#chunk-1\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 18,
+      "completion_tokens": 600
+    },
+    {
+      "id": "doc_02",
+      "category": "doc_search",
+      "latency_s": 0.006,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task doc_02. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"faiss_notes.md\", \"chunk_id\": 0, \"score\": 0.97837895154953, \"text\": \"# FAISS indexing notes\\n\\nThis project indexes documents with FAISS IndexFlatIP over L2-normalized\\nvectors, which is equivalent to cosine similarity. The index is exact: every\\nquery vector is compared with every stored chunk. That is acceptable because\\nthe bundled corpus is small.\\n\\nThe default embedding path does not call a paid API. Chunks are vectorized with\\nTF-IDF, then reduced with TruncatedSVD. Vectors are L2-normalized before they\\nare added to the FAISS index.\\n\\nIf `senten\", \"citation\": \"faiss_notes.md#chunk-0\"}, {\"source\": \"embeddings.md\", \"chunk_id\": 0, \"score\": 0.44723162055015564, \"text\": \"# Local embeddings\\n\\nOffline retrieval defaults to TF-IDF vectors reduced with TruncatedSVD using\\nrandom_state=0. The same corpus and the same query always produce the same\\nranking, which keeps unit tests stable.\\n\\nThe vector width after SVD is 64 when the corpus is large enough. Very small\\ncorpora fall back to the raw TF-IDF width. All vectors are L2-normalized\\nbefore FAISS indexing.\\n\\nPaid embedding APIs are not required. The retriever can be rebuilt at process\\nstart from the\", \"citation\": \"embeddings.md#chunk-0\"}, {\"source\": \"faiss_notes.md\", \"chunk_id\": 1, \"score\": 0.314046710729599, \"text\": \"Vectors are L2-normalized before they\\nare added to the FAISS index.\\n\\nIf `sentence-transformers` is installed and `DOC_EMBEDDINGS=sentence-transformers`,\\nthe same FAISS index can be rebuilt with MiniLM-style dense vectors. Tests and\\nthe default Docker image stay on the TF-IDF path so they run offline.\", \"citation\": \"faiss_notes.md#chunk-1\"}, {\"source\": \"evaluation.md\", \"chunk_id\": 1, \"score\": 0.058760665357112885, \"text\": \"a real run with\\nan API key. Offline checks use the mock LLM and are labeled as mock results.\\n\\nA task counts as a tool-call hit when every expected tool appears at least once\\nin the trace. Answer success uses keyword checks against the reference answer,\\nnot a second LLM judge.\", \"citation\": \"evaluation.md#chunk-1\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 20,
+      "completion_tokens": 575
+    },
+    {
+      "id": "doc_03",
+      "category": "doc_search",
+      "latency_s": 0.0062,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task doc_03. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"langgraph_agent.md\", \"chunk_id\": 0, \"score\": 0.9046235680580139, \"text\": \"# LangGraph control flow\\n\\nThe agent is a LangGraph `StateGraph` with an `agent` node, two tool nodes, and\\na `reflect` node. The model is bound to four tools: `web_search`, `python_exec`,\\n`sql_query`, and `doc_search`. Safe tools run in `safe_tools`. `python_exec`\\nruns in `sensitive_tools`.\\n\\nThe research agent stores conversation state under a thread_id and resumes\\ninterrupted runs from the same checkpoint. Production uses a SQLite\\ncheckpointer. Tests use an in-memory saver.\", \"citation\": \"langgraph_agent.md#chunk-0\"}, {\"source\": \"hitl_approval.md\", \"chunk_id\": 0, \"score\": 0.40255463123321533, \"text\": \"# Human approval for sensitive tools\\n\\npython_exec is the sensitive tool and the graph compiles with\\ninterrupt_before=['sensitive_tools'] when HITL is enabled. Safe tools such as\\n`sql_query` and `doc_search` do not pause.\\n\\nWhen a run stops, `GET /threads/{thread_id}` shows the pending tool calls.\\n`POST /threads/{thread_id}/resume` continues the same checkpoint. An approval\\nlets the sandbox run. A rejection writes a tool message that the user denied\\nthe call, then returns contr\", \"citation\": \"hitl_approval.md#chunk-0\"}, {\"source\": \"sse_streaming.md\", \"chunk_id\": 0, \"score\": 0.11177513003349304, \"text\": \"# Server-sent events\\n\\nThe FastAPI server emits SSE events named token, step, tool_start, tool_end,\\ninterrupt, and done. Token events carry partial model text. Step events mark\\ngraph node boundaries. Tool events include the tool name and a short argument\\nsummary.\\n\\nClients should keep the `thread_id` from the first response. Later messages on\\nthe same thread reuse checkpointed memory. If a run pauses for approval, the\\nstream ends with an `interrupt` event instead of `done`.\\n\\nA\", \"citation\": \"sse_streaming.md#chunk-0\"}, {\"source\": \"embeddings.md\", \"chunk_id\": 0, \"score\": 0.010808628052473068, \"text\": \"# Local embeddings\\n\\nOffline retrieval defaults to TF-IDF vectors reduced with TruncatedSVD using\\nrandom_state=0. The same corpus and the same query always produce the same\\nranking, which keeps unit tests stable.\\n\\nThe vector width after SVD is 64 when the corpus is large enough. Very small\\ncorpora fall back to the raw TF-IDF width. All vectors are L2-normalized\\nbefore FAISS indexing.\\n\\nPaid embedding APIs are not required. The retriever can be rebuilt at process\\nstart from the\", \"citation\": \"embeddings.md#chunk-0\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 673
+    },
+    {
+      "id": "doc_04",
+      "category": "doc_search",
+      "latency_s": 0.0059,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task doc_04. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"sqlite_chinook.md\", \"chunk_id\": 0, \"score\": 0.9728484153747559, \"text\": \"# Chinook SQL notes\\n\\nThe SQL tool opens the bundled Chinook database in read-only mode\\n(`mode=ro`). Only `SELECT` and `WITH` statements are accepted. Writes,\\nschema changes, `ATTACH`, and multi-statement scripts are rejected before\\nthey reach SQLite.\\n\\nThe bundled Chinook snapshot contains 3503 tracks, 347 albums, and 275 artists.\\nIt also has customers, invoices, employees, genres, and playlists for a\\nfictional digital music store.\\n\\nThe `sql_query` tool description includes th\", \"citation\": \"sqlite_chinook.md#chunk-0\"}, {\"source\": \"embeddings.md\", \"chunk_id\": 1, \"score\": 0.038119856268167496, \"text\": \"g APIs are not required. The retriever can be rebuilt at process\\nstart from the markdown files in `data/docs/`.\", \"citation\": \"embeddings.md#chunk-1\"}, {\"source\": \"faiss_notes.md\", \"chunk_id\": 0, \"score\": 0.035661615431308746, \"text\": \"# FAISS indexing notes\\n\\nThis project indexes documents with FAISS IndexFlatIP over L2-normalized\\nvectors, which is equivalent to cosine similarity. The index is exact: every\\nquery vector is compared with every stored chunk. That is acceptable because\\nthe bundled corpus is small.\\n\\nThe default embedding path does not call a paid API. Chunks are vectorized with\\nTF-IDF, then reduced with TruncatedSVD. Vectors are L2-normalized before they\\nare added to the FAISS index.\\n\\nIf `senten\", \"citation\": \"faiss_notes.md#chunk-0\"}, {\"source\": \"evaluation.md\", \"chunk_id\": 0, \"score\": 0.008558093570172787, \"text\": \"# Evaluation harness\\n\\nThe evaluation set contains 50 tasks across five categories with 10 tasks each.\\nThe categories are `web_search`, `sql_query`, `python_exec`, `doc_search`, and\\n`multi_tool`. Each task lists the expected tool names and a reference answer.\\n\\nThe runner records task success, tool-call accuracy, average latency, and an\\nestimated token cost. Live model scores are only written after a real run with\\nan API key. Offline checks use the mock LLM and are labeled as m\", \"citation\": \"evaluation.md#chunk-0\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 22,
+      "completion_tokens": 578
+    },
+    {
+      "id": "doc_05",
+      "category": "doc_search",
+      "latency_s": 0.0069,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task doc_05. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"python_sandbox.md\", \"chunk_id\": 0, \"score\": 0.9752744436264038, \"text\": \"# Sandboxed Python execution\\n\\n`python_exec` runs untrusted snippets in a separate process. The child process\\nstarts with a stripped environment, a restricted import hook, and no network\\nmodules. `socket`, `urllib`, `http`, `subprocess`, and `os` are blocked.\\n\\nThe sandbox default timeout is 5 seconds and stdout is capped at 8000\\ncharacters. A snippet that loops forever is killed when the timeout expires.\\nOversized output is truncated and marked as truncated in the tool payload\", \"citation\": \"python_sandbox.md#chunk-0\"}, {\"source\": \"python_sandbox.md\", \"chunk_id\": 1, \"score\": 0.12431982904672623, \"text\": \"pires.\\nOversized output is truncated and marked as truncated in the tool payload.\\n\\nBecause the tool can still consume CPU, it is treated as sensitive. With HITL\\nenabled, the graph pauses before the sandbox runs and waits for approval.\", \"citation\": \"python_sandbox.md#chunk-1\"}, {\"source\": \"hitl_approval.md\", \"chunk_id\": 0, \"score\": 0.08611129969358444, \"text\": \"# Human approval for sensitive tools\\n\\npython_exec is the sensitive tool and the graph compiles with\\ninterrupt_before=['sensitive_tools'] when HITL is enabled. Safe tools such as\\n`sql_query` and `doc_search` do not pause.\\n\\nWhen a run stops, `GET /threads/{thread_id}` shows the pending tool calls.\\n`POST /threads/{thread_id}/resume` continues the same checkpoint. An approval\\nlets the sandbox run. A rejection writes a tool message that the user denied\\nthe call, then returns contr\", \"citation\": \"hitl_approval.md#chunk-0\"}, {\"source\": \"langgraph_agent.md\", \"chunk_id\": 1, \"score\": 0.08410709351301193, \"text\": \"eckpoint. Production uses a SQLite\\ncheckpointer. Tests use an in-memory saver.\\n\\nA hard `max_steps` guard stops the loop if the model keeps calling tools. The\\ndefault limit is 12 agent turns per user message.\", \"citation\": \"langgraph_agent.md#chunk-1\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 16,
+      "completion_tokens": 542
+    },
+    {
+      "id": "doc_06",
+      "category": "doc_search",
+      "latency_s": 0.0061,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task doc_06. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"sse_streaming.md\", \"chunk_id\": 0, \"score\": 0.9842503070831299, \"text\": \"# Server-sent events\\n\\nThe FastAPI server emits SSE events named token, step, tool_start, tool_end,\\ninterrupt, and done. Token events carry partial model text. Step events mark\\ngraph node boundaries. Tool events include the tool name and a short argument\\nsummary.\\n\\nClients should keep the `thread_id` from the first response. Later messages on\\nthe same thread reuse checkpointed memory. If a run pauses for approval, the\\nstream ends with an `interrupt` event instead of `done`.\\n\\nA\", \"citation\": \"sse_streaming.md#chunk-0\"}, {\"source\": \"sse_streaming.md\", \"chunk_id\": 1, \"score\": 0.17779235541820526, \"text\": \"s for approval, the\\nstream ends with an `interrupt` event instead of `done`.\\n\\nA non-streaming `POST /chat` path is also available for simple clients. It\\nreturns the final answer or the pending approval payload as JSON.\", \"citation\": \"sse_streaming.md#chunk-1\"}, {\"source\": \"rag_overview.md\", \"chunk_id\": 1, \"score\": 0.08535230904817581, \"text\": \"answer\\ncan cite where a claim came from.\\n\\nRetrieval is a tool, not a hidden preprocessor. The model decides when to call\\n`doc_search`. If the first query returns nothing useful, the reflect step can\\nask the model to try a narrower query.\", \"citation\": \"rag_overview.md#chunk-1\"}, {\"source\": \"evaluation.md\", \"chunk_id\": 0, \"score\": 0.05434528365731239, \"text\": \"# Evaluation harness\\n\\nThe evaluation set contains 50 tasks across five categories with 10 tasks each.\\nThe categories are `web_search`, `sql_query`, `python_exec`, `doc_search`, and\\n`multi_tool`. Each task lists the expected tool names and a reference answer.\\n\\nThe runner records task success, tool-call accuracy, average latency, and an\\nestimated token cost. Live model scores are only written after a real run with\\nan API key. Offline checks use the mock LLM and are labeled as m\", \"citation\": \"evaluation.md#chunk-0\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 17,
+      "completion_tokens": 542
+    },
+    {
+      "id": "doc_07",
+      "category": "doc_search",
+      "latency_s": 0.0061,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task doc_07. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"hitl_approval.md\", \"chunk_id\": 0, \"score\": 0.9248518943786621, \"text\": \"# Human approval for sensitive tools\\n\\npython_exec is the sensitive tool and the graph compiles with\\ninterrupt_before=['sensitive_tools'] when HITL is enabled. Safe tools such as\\n`sql_query` and `doc_search` do not pause.\\n\\nWhen a run stops, `GET /threads/{thread_id}` shows the pending tool calls.\\n`POST /threads/{thread_id}/resume` continues the same checkpoint. An approval\\nlets the sandbox run. A rejection writes a tool message that the user denied\\nthe call, then returns contr\", \"citation\": \"hitl_approval.md#chunk-0\"}, {\"source\": \"langgraph_agent.md\", \"chunk_id\": 0, \"score\": 0.3652939796447754, \"text\": \"# LangGraph control flow\\n\\nThe agent is a LangGraph `StateGraph` with an `agent` node, two tool nodes, and\\na `reflect` node. The model is bound to four tools: `web_search`, `python_exec`,\\n`sql_query`, and `doc_search`. Safe tools run in `safe_tools`. `python_exec`\\nruns in `sensitive_tools`.\\n\\nThe research agent stores conversation state under a thread_id and resumes\\ninterrupted runs from the same checkpoint. Production uses a SQLite\\ncheckpointer. Tests use an in-memory saver.\", \"citation\": \"langgraph_agent.md#chunk-0\"}, {\"source\": \"python_sandbox.md\", \"chunk_id\": 1, \"score\": 0.2132265269756317, \"text\": \"pires.\\nOversized output is truncated and marked as truncated in the tool payload.\\n\\nBecause the tool can still consume CPU, it is treated as sensitive. With HITL\\nenabled, the graph pauses before the sandbox runs and waits for approval.\", \"citation\": \"python_sandbox.md#chunk-1\"}, {\"source\": \"python_sandbox.md\", \"chunk_id\": 0, \"score\": 0.10198140144348145, \"text\": \"# Sandboxed Python execution\\n\\n`python_exec` runs untrusted snippets in a separate process. The child process\\nstarts with a stripped environment, a restricted import hook, and no network\\nmodules. `socket`, `urllib`, `http`, `subprocess`, and `os` are blocked.\\n\\nThe sandbox default timeout is 5 seconds and stdout is capped at 8000\\ncharacters. A snippet that loops forever is killed when the timeout expires.\\nOversized output is truncated and marked as truncated in the tool payload\", \"citation\": \"python_sandbox.md#chunk-0\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 22,
+      "completion_tokens": 611
+    },
+    {
+      "id": "doc_08",
+      "category": "doc_search",
+      "latency_s": 0.0059,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task doc_08. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"evaluation.md\", \"chunk_id\": 0, \"score\": 0.9253652691841125, \"text\": \"# Evaluation harness\\n\\nThe evaluation set contains 50 tasks across five categories with 10 tasks each.\\nThe categories are `web_search`, `sql_query`, `python_exec`, `doc_search`, and\\n`multi_tool`. Each task lists the expected tool names and a reference answer.\\n\\nThe runner records task success, tool-call accuracy, average latency, and an\\nestimated token cost. Live model scores are only written after a real run with\\nan API key. Offline checks use the mock LLM and are labeled as m\", \"citation\": \"evaluation.md#chunk-0\"}, {\"source\": \"hitl_approval.md\", \"chunk_id\": 1, \"score\": 0.20087306201457977, \"text\": \"ejection writes a tool message that the user denied\\nthe call, then returns control to the model.\\n\\nEval runs set `HITL_ENABLED=false` or auto-approve so the 50-task harness can\\nfinish without a person in the loop.\", \"citation\": \"hitl_approval.md#chunk-1\"}, {\"source\": \"embeddings.md\", \"chunk_id\": 0, \"score\": 0.07524334639310837, \"text\": \"# Local embeddings\\n\\nOffline retrieval defaults to TF-IDF vectors reduced with TruncatedSVD using\\nrandom_state=0. The same corpus and the same query always produce the same\\nranking, which keeps unit tests stable.\\n\\nThe vector width after SVD is 64 when the corpus is large enough. Very small\\ncorpora fall back to the raw TF-IDF width. All vectors are L2-normalized\\nbefore FAISS indexing.\\n\\nPaid embedding APIs are not required. The retriever can be rebuilt at process\\nstart from the\", \"citation\": \"embeddings.md#chunk-0\"}, {\"source\": \"evaluation.md\", \"chunk_id\": 1, \"score\": 0.013399108313024044, \"text\": \"a real run with\\nan API key. Offline checks use the mock LLM and are labeled as mock results.\\n\\nA task counts as a tool-call hit when every expected tool appears at least once\\nin the trace. Answer success uses keyword checks against the reference answer,\\nnot a second LLM judge.\", \"citation\": \"evaluation.md#chunk-1\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 543
+    },
+    {
+      "id": "doc_09",
+      "category": "doc_search",
+      "latency_s": 0.0062,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task doc_09. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"embeddings.md\", \"chunk_id\": 0, \"score\": 0.8924750089645386, \"text\": \"# Local embeddings\\n\\nOffline retrieval defaults to TF-IDF vectors reduced with TruncatedSVD using\\nrandom_state=0. The same corpus and the same query always produce the same\\nranking, which keeps unit tests stable.\\n\\nThe vector width after SVD is 64 when the corpus is large enough. Very small\\ncorpora fall back to the raw TF-IDF width. All vectors are L2-normalized\\nbefore FAISS indexing.\\n\\nPaid embedding APIs are not required. The retriever can be rebuilt at process\\nstart from the\", \"citation\": \"embeddings.md#chunk-0\"}, {\"source\": \"faiss_notes.md\", \"chunk_id\": 0, \"score\": 0.7927941083908081, \"text\": \"# FAISS indexing notes\\n\\nThis project indexes documents with FAISS IndexFlatIP over L2-normalized\\nvectors, which is equivalent to cosine similarity. The index is exact: every\\nquery vector is compared with every stored chunk. That is acceptable because\\nthe bundled corpus is small.\\n\\nThe default embedding path does not call a paid API. Chunks are vectorized with\\nTF-IDF, then reduced with TruncatedSVD. Vectors are L2-normalized before they\\nare added to the FAISS index.\\n\\nIf `senten\", \"citation\": \"faiss_notes.md#chunk-0\"}, {\"source\": \"faiss_notes.md\", \"chunk_id\": 1, \"score\": 0.34709808230400085, \"text\": \"Vectors are L2-normalized before they\\nare added to the FAISS index.\\n\\nIf `sentence-transformers` is installed and `DOC_EMBEDDINGS=sentence-transformers`,\\nthe same FAISS index can be rebuilt with MiniLM-style dense vectors. Tests and\\nthe default Docker image stay on the TF-IDF path so they run offline.\", \"citation\": \"faiss_notes.md#chunk-1\"}, {\"source\": \"embeddings.md\", \"chunk_id\": 1, \"score\": 0.3114684820175171, \"text\": \"g APIs are not required. The retriever can be rebuilt at process\\nstart from the markdown files in `data/docs/`.\", \"citation\": \"embeddings.md#chunk-1\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 18,
+      "completion_tokens": 542
+    },
+    {
+      "id": "doc_10",
+      "category": "doc_search",
+      "latency_s": 0.006,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task doc_10. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"tool_calling.md\", \"chunk_id\": 0, \"score\": 0.9769819974899292, \"text\": \"# Tool errors and retries\\n\\nWhen a tool returns an error or an empty payload, the reflect node feeds a\\nstructured retry hint back to the model, up to max_tool_retries. The hint\\nincludes the tool name, the error text, and a short instruction to change the\\nquery or arguments.\\n\\nThe default retry budget is 2 extra attempts after the first failure. After\\nthat budget is spent, the model is asked to answer with whatever evidence it\\nhas, including the error.\\n\\nRetries share the same `m\", \"citation\": \"tool_calling.md#chunk-0\"}, {\"source\": \"tool_calling.md\", \"chunk_id\": 1, \"score\": 0.19790366291999817, \"text\": \"r with whatever evidence it\\nhas, including the error.\\n\\nRetries share the same `max_steps` guard as ordinary tool loops. A failing\\ntool cannot keep the graph running forever.\", \"citation\": \"tool_calling.md#chunk-1\"}, {\"source\": \"python_sandbox.md\", \"chunk_id\": 1, \"score\": 0.1256084144115448, \"text\": \"pires.\\nOversized output is truncated and marked as truncated in the tool payload.\\n\\nBecause the tool can still consume CPU, it is treated as sensitive. With HITL\\nenabled, the graph pauses before the sandbox runs and waits for approval.\", \"citation\": \"python_sandbox.md#chunk-1\"}, {\"source\": \"rag_overview.md\", \"chunk_id\": 1, \"score\": 0.11369545757770538, \"text\": \"answer\\ncan cite where a claim came from.\\n\\nRetrieval is a tool, not a hidden preprocessor. The model decides when to call\\n`doc_search`. If the first query returns nothing useful, the reflect step can\\nask the model to try a narrower query.\", \"citation\": \"rag_overview.md#chunk-1\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 19,
+      "completion_tokens": 478
+    },
+    {
+      "id": "multi_01",
+      "category": "multi_tool",
+      "latency_s": 0.0374,
+      "tools_called": [
+        "sql_query",
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task multi_01. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"n\"], \"rows\": [[3503]], \"row_count\": 1, \"truncated\": false}\npython_exec: {\"ok\": true, \"stdout\": \"3504\\n\", \"stderr\": \"\", \"result\": 3504, \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 20,
+      "completion_tokens": 95
+    },
+    {
+      "id": "multi_02",
+      "category": "multi_tool",
+      "latency_s": 0.0074,
+      "tools_called": [
+        "doc_search",
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task multi_02. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"sqlite_chinook.md\", \"chunk_id\": 0, \"score\": 0.9728484153747559, \"text\": \"# Chinook SQL notes\\n\\nThe SQL tool opens the bundled Chinook database in read-only mode\\n(`mode=ro`). Only `SELECT` and `WITH` statements are accepted. Writes,\\nschema changes, `ATTACH`, and multi-statement scripts are rejected before\\nthey reach SQLite.\\n\\nThe bundled Chinook snapshot contains 3503 tracks, 347 albums, and 275 artists.\\nIt also has customers, invoices, employees, genres, and playlists for a\\nfictional digital music store.\\n\\nThe `sql_query` tool description includes th\", \"citation\": \"sqlite_chinook.md#chunk-0\"}, {\"source\": \"embeddings.md\", \"chunk_id\": 1, \"score\": 0.038119856268167496, \"text\": \"g APIs are not required. The retriever can be rebuilt at process\\nstart from the markdown files in `data/docs/`.\", \"citation\": \"embeddings.md#chunk-1\"}, {\"source\": \"faiss_notes.md\", \"chunk_id\": 0, \"score\": 0.03566162288188934, \"text\": \"# FAISS indexing notes\\n\\nThis project indexes documents with FAISS IndexFlatIP over L2-normalized\\nvectors, which is equivalent to cosine similarity. The index is exact: every\\nquery vector is compared with every stored chunk. That is acceptable because\\nthe bundled corpus is small.\\n\\nThe default embedding path does not call a paid API. Chunks are vectorized with\\nTF-IDF, then reduced with TruncatedSVD. Vectors are L2-normalized before they\\nare added to the FAISS index.\\n\\nIf `senten\", \"citation\": \"faiss_notes.md#chunk-0\"}]}\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"n\"], \"rows\": [[3503]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 17,
+      "completion_tokens": 472
+    },
+    {
+      "id": "multi_03",
+      "category": "multi_tool",
+      "latency_s": 0.034,
+      "tools_called": [
+        "doc_search",
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task multi_03. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"python_sandbox.md\", \"chunk_id\": 0, \"score\": 0.9748357534408569, \"text\": \"# Sandboxed Python execution\\n\\n`python_exec` runs untrusted snippets in a separate process. The child process\\nstarts with a stripped environment, a restricted import hook, and no network\\nmodules. `socket`, `urllib`, `http`, `subprocess`, and `os` are blocked.\\n\\nThe sandbox default timeout is 5 seconds and stdout is capped at 8000\\ncharacters. A snippet that loops forever is killed when the timeout expires.\\nOversized output is truncated and marked as truncated in the tool payload\", \"citation\": \"python_sandbox.md#chunk-0\"}, {\"source\": \"python_sandbox.md\", \"chunk_id\": 1, \"score\": 0.14494797587394714, \"text\": \"pires.\\nOversized output is truncated and marked as truncated in the tool payload.\\n\\nBecause the tool can still consume CPU, it is treated as sensitive. With HITL\\nenabled, the graph pauses before the sandbox runs and waits for approval.\", \"citation\": \"python_sandbox.md#chunk-1\"}, {\"source\": \"hitl_approval.md\", \"chunk_id\": 0, \"score\": 0.10025234520435333, \"text\": \"# Human approval for sensitive tools\\n\\npython_exec is the sensitive tool and the graph compiles with\\ninterrupt_before=['sensitive_tools'] when HITL is enabled. Safe tools such as\\n`sql_query` and `doc_search` do not pause.\\n\\nWhen a run stops, `GET /threads/{thread_id}` shows the pending tool calls.\\n`POST /threads/{thread_id}/resume` continues the same checkpoint. An approval\\nlets the sandbox run. A rejection writes a tool message that the user denied\\nthe call, then returns contr\", \"citation\": \"hitl_approval.md#chunk-0\"}]}\npython_exec: {\"ok\": true, \"stdout\": \"5000\\n\", \"stderr\": \"\", \"result\": 5000, \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 19,
+      "completion_tokens": 487
+    },
+    {
+      "id": "multi_04",
+      "category": "multi_tool",
+      "latency_s": 1.7014,
+      "tools_called": [
+        "web_search",
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task multi_04. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"Fast Library for Number Theory\", \"url\": \"https://en.wikipedia.org/wiki/Fast_Library_for_Number_Theory\", \"snippet\": \"The Fast Library for Number Theory (FLINT) is a C library for number theory applications. It implements efficient versions of various ring arithmetics as well as derived functionality such as integer factorization using a quadratic sieve. The library is designed to be compiled with the GNU Multi-Precision Library (GMP) and is released under the GNU General Public License. It is developed by William Hart of the University of Kaiserslautern (formerly University of Warwick) and David Harvey of University of New South Wales (formerly Harvard University) to address the speed limitations of the PARI and NTL libraries.FLINT along with a Cython wrapper for it is distributed with SageMath. The development of FLINT has led to significant contributions in the areas of integer factorization and polynomial arithmetic. For example as of May, 2007 on certain platforms FLINT factors integers in the quadratic sieve range faster than any other general implementation, and as of February, 2008 it does arithmetic in \u2124[x] faster than any other package.\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"faiss_notes.md\", \"chunk_id\": 0, \"score\": 0.9705435633659363, \"text\": \"# FAISS indexing notes\\n\\nThis project indexes documents with FAISS IndexFlatIP over L2-normalized\\nvectors, which is equivalent to cosine similarity. The index is exact: every\\nquery vector is compared with every stored chunk. That is acceptable because\\nthe bundled corpus is small.\\n\\nThe default embedding path does not call a paid API. Chunks are vectorized with\\nTF-IDF, then reduced with TruncatedSVD. Vectors are L2-normalized before they\\nare added to the FAISS index.\\n\\nIf `senten\", \"citation\": \"faiss_notes.md#chunk-0\"}, {\"source\": \"faiss_notes.md\", \"chunk_id\": 1, \"score\": 0.4810704290866852, \"text\": \"Vectors are L2-normalized before they\\nare added to the FAISS index.\\n\\nIf `sentence-transformers` is installed and `DOC_EMBEDDINGS=sentence-transformers`,\\nthe same FAISS index can be rebuilt with MiniLM-style dense vectors. Tests and\\nthe default Docker image stay on the TF-IDF path so they run offline.\", \"citation\": \"faiss_notes.md#chunk-1\"}, {\"source\": \"embeddings.md\", \"chunk_id\": 0, \"score\": 0.45921316742897034, \"text\": \"# Local embeddings\\n\\nOffline retrieval defaults to TF-IDF vectors reduced with TruncatedSVD using\\nrandom_state=0. The same corpus and the same query always produce the same\\nranking, which keeps unit tests stable.\\n\\nThe vector width after SVD is 64 when the corpus is large enough. Very small\\ncorpora fall back to the raw TF-IDF width. All vectors are L2-normalized\\nbefore FAISS indexing.\\n\\nPaid embedding APIs are not required. The retriever can be rebuilt at process\\nstart from the\", \"citation\": \"embeddings.md#chunk-0\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 21,
+      "completion_tokens": 757
+    },
+    {
+      "id": "multi_05",
+      "category": "multi_tool",
+      "latency_s": 0.0379,
+      "tools_called": [
+        "sql_query",
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task multi_05. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"n\"], \"rows\": [[347]], \"row_count\": 1, \"truncated\": false}\npython_exec: {\"ok\": true, \"stdout\": \"694\\n\", \"stderr\": \"\", \"result\": 694, \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 21,
+      "completion_tokens": 92
+    },
+    {
+      "id": "multi_06",
+      "category": "multi_tool",
+      "latency_s": 1.1858,
+      "tools_called": [
+        "web_search",
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task multi_06. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"SQLite - Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/SQLite\", \"snippet\": \"SQLite is a library that software developers embed in their apps, following PostgreSQL syntax and implementing most of the SQL standard. It is the most widely deployed database engine, used by web browsers, operating systems, mobile phones, and other embedded systems.\", \"source\": \"duckduckgo\"}, {\"title\": \"DB Browser for SQLite\", \"url\": \"https://grokipedia.com/page/DB_Browser_for_SQLite\", \"snippet\": \"DB Browser for SQLite is a recommended tool for manually parsing WeChat database files. It supports Mac and Windows operating systems. The tool is described as evergreen. Official website: Source:\", \"source\": \"duckduckgo\"}, {\"title\": \"SQLite Home Page\", \"url\": \"https://sqlite.org/index.html\", \"snippet\": \"SQLite is a C-language library that implements a SQL database engine for mobile phones, computers and other applications. Learn more about SQLite features, file format, stability, compatibility and public-domain source code.\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"n\"], \"rows\": [[275]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 315
+    },
+    {
+      "id": "multi_07",
+      "category": "multi_tool",
+      "latency_s": 0.0364,
+      "tools_called": [
+        "doc_search",
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task multi_07. Tool results:\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"evaluation.md\", \"chunk_id\": 0, \"score\": 0.9055134654045105, \"text\": \"# Evaluation harness\\n\\nThe evaluation set contains 50 tasks across five categories with 10 tasks each.\\nThe categories are `web_search`, `sql_query`, `python_exec`, `doc_search`, and\\n`multi_tool`. Each task lists the expected tool names and a reference answer.\\n\\nThe runner records task success, tool-call accuracy, average latency, and an\\nestimated token cost. Live model scores are only written after a real run with\\nan API key. Offline checks use the mock LLM and are labeled as m\", \"citation\": \"evaluation.md#chunk-0\"}, {\"source\": \"hitl_approval.md\", \"chunk_id\": 1, \"score\": 0.2957589030265808, \"text\": \"ejection writes a tool message that the user denied\\nthe call, then returns control to the model.\\n\\nEval runs set `HITL_ENABLED=false` or auto-approve so the 50-task harness can\\nfinish without a person in the loop.\", \"citation\": \"hitl_approval.md#chunk-1\"}, {\"source\": \"embeddings.md\", \"chunk_id\": 0, \"score\": 0.06773272156715393, \"text\": \"# Local embeddings\\n\\nOffline retrieval defaults to TF-IDF vectors reduced with TruncatedSVD using\\nrandom_state=0. The same corpus and the same query always produce the same\\nranking, which keeps unit tests stable.\\n\\nThe vector width after SVD is 64 when the corpus is large enough. Very small\\ncorpora fall back to the raw TF-IDF width. All vectors are L2-normalized\\nbefore FAISS indexing.\\n\\nPaid embedding APIs are not required. The retriever can be rebuilt at process\\nstart from the\", \"citation\": \"embeddings.md#chunk-0\"}]}\npython_exec: {\"ok\": true, \"stdout\": \"10.0\\n\", \"stderr\": \"\", \"result\": 10.0, \"truncated\": false, \"empty\": false, \"error\": null}",
+      "interrupted": false,
+      "prompt_tokens": 19,
+      "completion_tokens": 482
+    },
+    {
+      "id": "multi_08",
+      "category": "multi_tool",
+      "latency_s": 0.0072,
+      "tools_called": [
+        "sql_query",
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task multi_08. Tool results:\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"n\"], \"rows\": [[13]], \"row_count\": 1, \"truncated\": false}\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"sqlite_chinook.md\", \"chunk_id\": 0, \"score\": 0.9728484153747559, \"text\": \"# Chinook SQL notes\\n\\nThe SQL tool opens the bundled Chinook database in read-only mode\\n(`mode=ro`). Only `SELECT` and `WITH` statements are accepted. Writes,\\nschema changes, `ATTACH`, and multi-statement scripts are rejected before\\nthey reach SQLite.\\n\\nThe bundled Chinook snapshot contains 3503 tracks, 347 albums, and 275 artists.\\nIt also has customers, invoices, employees, genres, and playlists for a\\nfictional digital music store.\\n\\nThe `sql_query` tool description includes th\", \"citation\": \"sqlite_chinook.md#chunk-0\"}, {\"source\": \"embeddings.md\", \"chunk_id\": 1, \"score\": 0.038119856268167496, \"text\": \"g APIs are not required. The retriever can be rebuilt at process\\nstart from the markdown files in `data/docs/`.\", \"citation\": \"embeddings.md#chunk-1\"}, {\"source\": \"faiss_notes.md\", \"chunk_id\": 0, \"score\": 0.03566162288188934, \"text\": \"# FAISS indexing notes\\n\\nThis project indexes documents with FAISS IndexFlatIP over L2-normalized\\nvectors, which is equivalent to cosine similarity. The index is exact: every\\nquery vector is compared with every stored chunk. That is acceptable because\\nthe bundled corpus is small.\\n\\nThe default embedding path does not call a paid API. Chunks are vectorized with\\nTF-IDF, then reduced with TruncatedSVD. Vectors are L2-normalized before they\\nare added to the FAISS index.\\n\\nIf `senten\", \"citation\": \"faiss_notes.md#chunk-0\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 19,
+      "completion_tokens": 471
+    },
+    {
+      "id": "multi_09",
+      "category": "multi_tool",
+      "latency_s": 1.3924,
+      "tools_called": [
+        "web_search",
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task multi_09. Tool results:\nweb_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"title\": \"LangGraph\", \"url\": \"https://en.wikipedia.org/wiki/LangGraph\", \"snippet\": \"LangChain is a software framework that helps facilitate the integration of large language models (LLMs) into applications. As a language model integration framework, LangChain's use-cases largely overlap with those of language models in general, including document analysis and summarization, chatbots, and code analysis.\", \"source\": \"duckduckgo\"}, {\"title\": \"LangGraph\", \"url\": \"https://grokipedia.com/page/LangGraph\", \"snippet\": \"LangGraph is an MIT-licensed open-source low-level orchestration framework developed by the LangChain team for building resilient, stateful, multi-actor AI agents as graphs, with official implementations in Python and JavaScript/TypeScript (LangGrap\u2026\", \"source\": \"duckduckgo\"}], \"provider\": \"duckduckgo\", \"fallback_errors\": null}\ndoc_search: {\"ok\": true, \"empty\": false, \"error\": null, \"results\": [{\"source\": \"langgraph_agent.md\", \"chunk_id\": 0, \"score\": 0.6925318241119385, \"text\": \"# LangGraph control flow\\n\\nThe agent is a LangGraph `StateGraph` with an `agent` node, two tool nodes, and\\na `reflect` node. The model is bound to four tools: `web_search`, `python_exec`,\\n`sql_query`, and `doc_search`. Safe tools run in `safe_tools`. `python_exec`\\nruns in `sensitive_tools`.\\n\\nThe research agent stores conversation state under a thread_id and resumes\\ninterrupted runs from the same checkpoint. Production uses a SQLite\\ncheckpointer. Tests use an in-memory saver.\", \"citation\": \"langgraph_agent.md#chunk-0\"}, {\"source\": \"hitl_approval.md\", \"chunk_id\": 0, \"score\": 0.6636515855789185, \"text\": \"# Human approval for sensitive tools\\n\\npython_exec is the sensitive tool and the graph compiles with\\ninterrupt_before=['sensitive_tools'] when HITL is enabled. Safe tools such as\\n`sql_query` and `doc_search` do not pause.\\n\\nWhen a run stops, `GET /threads/{thread_id}` shows the pending tool calls.\\n`POST /threads/{thread_id}/resume` continues the same checkpoint. An approval\\nlets the sandbox run. A rejection writes a tool message that the user denied\\nthe call, then returns contr\", \"citation\": \"hitl_approval.md#chunk-0\"}, {\"source\": \"sse_streaming.md\", \"chunk_id\": 0, \"score\": 0.3700012266635895, \"text\": \"# Server-sent events\\n\\nThe FastAPI server emits SSE events named token, step, tool_start, tool_end,\\ninterrupt, and done. Token events carry partial model text. Step events mark\\ngraph node boundaries. Tool events include the tool name and a short argument\\nsummary.\\n\\nClients should keep the `thread_id` from the first response. Later messages on\\nthe same thread reuse checkpointed memory. If a run pauses for approval, the\\nstream ends with an `interrupt` event instead of `done`.\\n\\nA\", \"citation\": \"sse_streaming.md#chunk-0\"}]}",
+      "interrupted": false,
+      "prompt_tokens": 16,
+      "completion_tokens": 728
+    },
+    {
+      "id": "multi_10",
+      "category": "multi_tool",
+      "latency_s": 0.0348,
+      "tools_called": [
+        "python_exec",
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Task multi_10. Tool results:\npython_exec: {\"ok\": true, \"stdout\": \"720\\n\", \"stderr\": \"\", \"result\": 720, \"truncated\": false, \"empty\": false, \"error\": null}\nsql_query: {\"ok\": true, \"empty\": false, \"error\": null, \"columns\": [\"n\"], \"rows\": [[25]], \"row_count\": 1, \"truncated\": false}",
+      "interrupted": false,
+      "prompt_tokens": 19,
+      "completion_tokens": 92
+    }
+  ],
+  "written_at": "2026-12-18T13:06:18.749949+00:00"
+}

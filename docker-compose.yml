@@ -1,0 +1,16 @@
+services:
+  research-agent:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      RESEARCH_AGENT_ROOT: /app
+      CHECKPOINT_PATH: /app/data/checkpoints.sqlite
+      RUN_LOG_PATH: /app/logs/runs.jsonl
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./results:/app/results
+    restart: unless-stopped

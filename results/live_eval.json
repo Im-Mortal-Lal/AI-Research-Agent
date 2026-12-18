@@ -1,0 +1,22 @@
+{
+  "measured": false,
+  "reason": "not yet measured; requires OPENAI_API_KEY",
+  "models": {
+    "gpt-4o-mini": {
+      "measured": false,
+      "reason": "not yet measured; requires OPENAI_API_KEY",
+      "task_success_rate": null,
+      "tool_call_accuracy": null,
+      "average_latency_s": null,
+      "estimated_token_cost_usd": null
+    },
+    "gemini": {
+      "measured": false,
+      "reason": "not yet measured; requires GEMINI_API_KEY",
+      "task_success_rate": null,
+      "tool_call_accuracy": null,
+      "average_latency_s": null,
+      "estimated_token_cost_usd": null
+    }
+  }
+}

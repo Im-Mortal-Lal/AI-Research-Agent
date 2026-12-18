@@ -1,0 +1,14 @@
+{
+  "measured": true,
+  "mode": "dry_run",
+  "schema_ok": true,
+  "n_tasks": 50,
+  "categories": {
+    "web_search": 10,
+    "sql_query": 10,
+    "python_exec": 10,
+    "doc_search": 10,
+    "multi_tool": 10
+  },
+  "written_at": "2026-12-18T13:06:27.531327+00:00"
+}
