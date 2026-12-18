@@ -34,14 +34,18 @@ def test_index_serves_chat_ui():
     assert "text/html" in response.headers["content-type"]
     assert "Research Agent" in response.text
     assert "/static/app.js" in response.text
+    assert "/static/display.js" in response.text
     css = client.get("/static/app.css")
     js = client.get("/static/app.js")
+    display = client.get("/static/display.js")
     icon = client.get("/static/favicon.svg")
     assert css.status_code == 200
     assert js.status_code == 200
+    assert display.status_code == 200
     assert icon.status_code == 200
     assert "--red:" in css.text
-    assert "POST" in js.text or "/chat" in js.text
+    assert "prettyJson" not in js.text
+    assert "displayAssistant" in display.text
 
 
 def test_config_and_thread_list():

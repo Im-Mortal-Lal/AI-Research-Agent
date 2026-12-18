@@ -91,16 +91,12 @@ function renderMarkdown(source) {
   return blocks.join("").replace(/@@FENCE(\d+)@@/g, (_, index) => fences[Number(index)]);
 }
 
-function prettyJson(value) {
-  if (value == null) return "";
-  if (typeof value === "string") {
-    try {
-      return JSON.stringify(JSON.parse(value), null, 2);
-    } catch {
-      return value;
-    }
-  }
-  return JSON.stringify(value, null, 2);
+function readableArgs(name, args) {
+  return ResearchDisplay.summarizeArgs(name, args);
+}
+
+function readableResult(name, content) {
+  return ResearchDisplay.summarizeResult(name, content);
 }
 
 function setStreaming(active) {
@@ -112,7 +108,20 @@ function setStreaming(active) {
 
 function showHitl(payload) {
   state.pendingHitl = payload;
-  els.hitlPayload.textContent = prettyJson(payload.pending_tool_calls || payload);
+  const calls = payload.pending_tool_calls || [];
+  els.hitlPayload.innerHTML = "";
+  for (const call of calls) {
+    const block = document.createElement("div");
+    block.className = "hitl-call";
+    const name = document.createElement("div");
+    name.className = "tool-name";
+    name.textContent = call.name || "tool";
+    const body = document.createElement("pre");
+    body.className = "tool-code";
+    body.textContent = readableArgs(call.name, call.args);
+    block.append(name, body);
+    els.hitlPayload.appendChild(block);
+  }
   els.hitlCard.classList.remove("hidden");
   setStreaming(false);
 }
@@ -120,7 +129,7 @@ function showHitl(payload) {
 function hideHitl() {
   state.pendingHitl = null;
   els.hitlCard.classList.add("hidden");
-  els.hitlPayload.textContent = "";
+  els.hitlPayload.innerHTML = "";
 }
 
 function upsertThread(threadId, title) {
@@ -181,13 +190,31 @@ function renderEmpty() {
   }
 }
 
+function visibleAssistant(content) {
+  return ResearchDisplay.displayAssistant(content);
+}
+
 function appendMessage(role, content) {
+  const shown = role === "assistant" ? visibleAssistant(content) : content;
+  if (role === "assistant" && !shown) return null;
   const article = document.createElement("article");
   article.className = `msg ${role}`;
-  article.innerHTML = `<div class="msg-role">${role}</div><div class="msg-body">${renderMarkdown(content)}</div>`;
+  article.innerHTML = `<div class="msg-role">${role}</div><div class="msg-body">${renderMarkdown(shown)}</div>`;
   els.transcript.appendChild(article);
   els.transcript.scrollTop = els.transcript.scrollHeight;
   return article.querySelector(".msg-body");
+}
+
+function writeAssistant(body, content) {
+  const shown = visibleAssistant(content);
+  if (!shown) {
+    if (body) body.closest(".msg")?.remove();
+    return null;
+  }
+  if (!body) return appendMessage("assistant", shown);
+  body.innerHTML = renderMarkdown(shown);
+  els.transcript.scrollTop = els.transcript.scrollHeight;
+  return body;
 }
 
 function appendStatus(text) {
@@ -210,15 +237,25 @@ function appendToolTrace(entry) {
   if (!details) {
     details = document.createElement("details");
     details.className = "tool-trace live";
-    details.open = true;
-    details.innerHTML = "<summary>Tool trace</summary>";
+    const summary = document.createElement("summary");
+    summary.textContent = "Tool trace";
+    details.appendChild(summary);
     els.transcript.appendChild(details);
   }
   const block = document.createElement("div");
   block.className = "tool-block";
   block.dataset.toolId = entry.id || "";
-  block.innerHTML = `<div class="tool-name">${escapeHtml(entry.name || "tool")}</div><pre>${escapeHtml(prettyJson(entry.args || {}))}</pre>`;
+  const name = document.createElement("div");
+  name.className = "tool-name";
+  name.textContent = entry.name || "tool";
+  const args = document.createElement("pre");
+  args.className = "tool-code";
+  args.textContent = readableArgs(entry.name, entry.args || {});
+  block.append(name, args);
   details.appendChild(block);
+  const summary = details.querySelector("summary");
+  const names = [...details.querySelectorAll(".tool-name")].map((node) => node.textContent);
+  summary.textContent = names.join(", ");
   els.transcript.scrollTop = els.transcript.scrollHeight;
   return block;
 }
@@ -232,8 +269,9 @@ function finishToolTrace(name, content, toolCallId) {
     [...blocks].reverse().find((item) => item.querySelector(".tool-name")?.textContent === name) ||
     blocks[blocks.length - 1];
   if (!block) return;
-  const result = document.createElement("pre");
-  result.textContent = prettyJson(content);
+  const result = document.createElement("div");
+  result.className = "tool-result";
+  result.textContent = readableResult(name, content);
   block.appendChild(result);
 }
 
@@ -329,9 +367,7 @@ async function streamRequest(url, body, title) {
       token(data) {
         clearStatus();
         assistantText += data.text || "";
-        if (!assistantBody) assistantBody = appendMessage("assistant", assistantText);
-        else assistantBody.innerHTML = renderMarkdown(assistantText);
-        els.transcript.scrollTop = els.transcript.scrollHeight;
+        assistantBody = writeAssistant(assistantBody, assistantText);
       },
       tool_start(data) {
         clearStatus();
@@ -350,7 +386,7 @@ async function streamRequest(url, body, title) {
       done(data) {
         clearStatus();
         sealToolTrace();
-        if (!assistantText && data.final_answer) appendMessage("assistant", data.final_answer);
+        if (data.final_answer) assistantBody = writeAssistant(assistantBody, assistantText || data.final_answer);
       },
     });
   } catch (error) {
