@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Research Agent</title>
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/app.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <div class="brand-name">Research Agent</div>
+            <div class="brand-sub">LangGraph workbench</div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-primary" id="new-thread">New thread</button>
+        <div class="sidebar-label">Threads</div>
+        <nav class="thread-list" id="thread-list" aria-label="Conversation threads"></nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar-meta" id="runtime-meta">Loading runtime…</div>
+          <div class="topbar-thread" id="active-thread-label">No thread selected</div>
+        </header>
+
+        <section class="transcript" id="transcript" aria-live="polite"></section>
+
+        <div class="hitl hidden" id="hitl-card">
+          <div class="hitl-kicker">Approval required</div>
+          <p class="hitl-copy">The graph paused before a sensitive tool. Review the pending call, then approve or reject.</p>
+          <pre class="hitl-payload" id="hitl-payload"></pre>
+          <div class="hitl-actions">
+            <button type="button" class="btn btn-primary" id="hitl-approve">Approve</button>
+            <button type="button" class="btn" id="hitl-reject">Reject</button>
+          </div>
+        </div>
+
+        <form class="composer" id="composer">
+          <label class="sr-only" for="prompt">Message</label>
+          <textarea id="prompt" rows="2" placeholder="Ask a question, or pick a starter prompt."></textarea>
+          <div class="composer-actions">
+            <button type="button" class="btn hidden" id="stop-btn">Stop</button>
+            <button type="submit" class="btn btn-primary" id="send-btn">Send</button>
+          </div>
+        </form>
+      </main>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

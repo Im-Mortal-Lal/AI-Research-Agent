@@ -83,6 +83,8 @@ def serialize_messages(graph, thread_id: str) -> list[dict[str, Any]]:
             item["tool_calls"] = message.tool_calls
         if getattr(message, "name", None):
             item["name"] = message.name
+        if getattr(message, "tool_call_id", None):
+            item["tool_call_id"] = message.tool_call_id
         serialized.append(item)
     return serialized
 
@@ -114,14 +116,18 @@ def iter_sse_events(graph, payload: dict[str, Any] | None, thread_id: str) -> It
                             "data": {
                                 "name": call.get("name"),
                                 "args": call.get("args"),
+                                "id": call.get("id"),
                                 "thread_id": thread_id,
                             },
                         }
                     if message.__class__.__name__ == "ToolMessage":
+                        content = message.content
                         yield {
                             "event": "tool_end",
                             "data": {
                                 "name": getattr(message, "name", None),
+                                "content": content if isinstance(content, str) else str(content),
+                                "tool_call_id": getattr(message, "tool_call_id", None),
                                 "thread_id": thread_id,
                             },
                         }

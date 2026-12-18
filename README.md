@@ -12,6 +12,7 @@ optional human approval before `python_exec` runs.
 - OpenAI-compatible chat client (`gpt-4o-mini` by default; Gemini or Ollama via base URL)
 - Deterministic mock LLM for offline tests
 - FastAPI + Server-Sent Events
+- Static chat UI served from the same FastAPI process
 - Tavily with DuckDuckGo fallback
 - FAISS + local TF-IDF / TruncatedSVD retrieval
 - SQLite (Chinook, read-only)
@@ -47,7 +48,7 @@ the offline self-check and are not live model scores.
 
 | Check | Measured | Result |
 | --- | --- | --- |
-| pytest unit + integration suite | yes | 41 passed, 0 failed |
+| pytest unit + integration suite | yes | 43 passed, 0 failed |
 | Eval dataset schema (50 tasks, 5 categories) | yes | valid |
 | Mock LLM 50-task self-check: task success rate | yes | 1.00 |
 | Mock LLM 50-task self-check: tool-call accuracy | yes | 1.00 |
@@ -68,7 +69,7 @@ the network or the search backend returns nothing. Full mock output is in
 ## Repository layout
 
 ```
-src/research_agent/     agent, tools, API, eval runner
+src/research_agent/     agent, tools, API, eval runner, static UI
 data/chinook.sqlite     bundled Chinook database
 data/docs/              local retrieval corpus
 eval/tasks.jsonl        50-task evaluation set
@@ -110,10 +111,21 @@ export LLM_PROVIDER=ollama
 export OLLAMA_BASE_URL=http://localhost:11434/v1
 ```
 
-### FastAPI and SSE
+### FastAPI, UI, and SSE
 
 ```bash
 uvicorn research_agent.api:app --reload --port 8000
+```
+
+Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/). The chat UI is served
+by the same process. No Node build step is required. The page streams
+`POST /chat`, shows tool traces, and pauses for approval when `python_exec`
+is pending.
+
+For a local UI pass without a paid key:
+
+```bash
+LLM_PROVIDER=mock uvicorn research_agent.api:app --reload --port 8000
 ```
 
 ```bash
@@ -123,7 +135,8 @@ curl -N -X POST http://localhost:8000/chat \
 ```
 
 Reuse `thread_id` to keep conversation memory. `GET /threads/demo` returns the
-checkpointed history.
+checkpointed history. `GET /threads` lists threads created in this process.
+`GET /config` returns the active provider, model, and HITL flag.
 
 ### HITL approve / resume
 

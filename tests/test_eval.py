@@ -32,8 +32,8 @@ def test_dry_run_writes_measured_schema_result(tmp_path):
     assert output.exists()
 
 
-def test_mock_self_check_runs_sql_python_and_docs():
-    payload = run_eval(mock=True, limit=5)
+def test_mock_self_check_runs_sql_python_and_docs(tmp_path):
+    payload = run_eval(mock=True, limit=5, output=tmp_path / "mock_eval.json")
     # first five tasks are web_search; run a targeted slice instead
     assert payload["mode"] == "mock"
     assert payload["measured"] is True

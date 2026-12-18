@@ -27,6 +27,44 @@ def test_health():
     assert response.json()["status"] == "ok"
 
 
+def test_index_serves_chat_ui():
+    client = _client([AIMessage(content="ok")], hitl=False)
+    response = client.get("/")
+    assert response.status_code == 200
+    assert "text/html" in response.headers["content-type"]
+    assert "Research Agent" in response.text
+    assert "/static/app.js" in response.text
+    css = client.get("/static/app.css")
+    js = client.get("/static/app.js")
+    icon = client.get("/static/favicon.svg")
+    assert css.status_code == 200
+    assert js.status_code == 200
+    assert icon.status_code == 200
+    assert "--red:" in css.text
+    assert "POST" in js.text or "/chat" in js.text
+
+
+def test_config_and_thread_list():
+    client = _client([AIMessage(content="Listed thread answer.")], hitl=False)
+    config = client.get("/config")
+    assert config.status_code == 200
+    payload = config.json()
+    assert "provider" in payload
+    assert "model" in payload
+    assert "hitl_enabled" in payload
+    assert "api_key" not in str(payload).lower()
+
+    empty = client.get("/threads")
+    assert empty.status_code == 200
+    assert empty.json()["threads"] == []
+
+    chat = client.post("/chat", json={"message": "hello threads", "thread_id": "api-list"})
+    assert chat.status_code == 200
+    listed = client.get("/threads").json()["threads"]
+    assert listed[0]["thread_id"] == "api-list"
+    assert "hello threads" in listed[0]["title"]
+
+
 def test_chat_json_and_thread_memory():
     client = _client(
         [

@@ -44,7 +44,7 @@ research-agent-eval = "research_agent.eval:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-research_agent = ["py.typed"]
+research_agent = ["py.typed", "static/*"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
