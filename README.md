@@ -42,14 +42,19 @@ More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md),
 
 ## Results
 
-Live gpt-4o-mini and Gemini evals have not been run. Those rows stay
-unmeasured until a provider key is available. Mock-LLM numbers below are from
-the offline self-check and are not live model scores.
+The live 50-task run below is a local Ollama evaluation with `llama3.2:latest`.
+`results/live_eval.json` records the provider as `ollama`. Web search used the
+DuckDuckGo fallback because no Tavily key was set. gpt-4o-mini and Gemini have
+not been measured.
 
 | Check | Measured | Result |
 | --- | --- | --- |
-| pytest unit + integration suite | yes | 43 passed, 0 failed |
+| pytest unit + integration suite | yes | 50 passed, 0 failed |
 | Eval dataset schema (50 tasks, 5 categories) | yes | valid |
+| Ollama `llama3.2:latest` task success rate | yes | 76.0% |
+| Ollama `llama3.2:latest` tool-call accuracy | yes | 84.0% |
+| Ollama `llama3.2:latest` average latency | yes | 16.28 s |
+| Ollama `llama3.2:latest` estimated token cost | yes | $0.00 |
 | Mock LLM 50-task self-check: task success rate | yes | 1.00 |
 | Mock LLM 50-task self-check: tool-call accuracy | yes | 1.00 |
 | Mock LLM 50-task self-check: average latency | yes | 0.3025 s |
@@ -58,12 +63,15 @@ the offline self-check and are not live model scores.
 | Gemini 50-task eval | no | not yet measured; requires `GEMINI_API_KEY` |
 | Docker image build | no | Docker was not available on the verification VM |
 
-The mock rows come from `python -m research_agent.eval --mock` on this
-machine. The mock planner issues the expected tools and then echoes the tool
-payload, so a perfect mock score is a harness check, not evidence that a live
-model will match it. Web search in that run used DuckDuckGo and can flake if
-the network or the search backend returns nothing. Full mock output is in
-`results/mock_eval.json`. Local tool and pytest notes are in
+The Ollama figures are 38 of 50 tasks passing the keyword check and 42 of 50
+calling every expected tool. Average latency in the result file is 16.2763
+seconds, shown above as 16.28 s. Estimated cost is $0.00 because the run was
+local. Per-category scores are in `results/live_eval.json`.
+
+The mock rows come from `python -m research_agent.eval --mock`. The mock
+planner issues the expected tools and then echoes the tool payload, so a
+perfect mock score is a harness check, not a live model score. Full mock
+output is in `results/mock_eval.json`. Local tool and pytest notes are in
 `results/local_verification.json`.
 
 ## Repository layout
@@ -173,5 +181,5 @@ python -m research_agent.eval
 
 ## License
 
-MIT. Copyright (c) 2026 Koturu Lalit Mohan. Chinook sample data is also MIT;
-see `data/CHINOOK_NOTICE.md`.
+MIT. Copyright (c) 2026 Koturu Lalit Mohan ([Im-Mortal-Lal](https://github.com/Im-Mortal-Lal)).
+Chinook sample data is also MIT; see `data/CHINOOK_NOTICE.md`.

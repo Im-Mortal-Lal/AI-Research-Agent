@@ -9,7 +9,7 @@
   },
   "pytest": {
     "measured": true,
-    "passed": 41,
+    "passed": 50,
     "failed": 0,
     "command": "pytest"
   },
@@ -67,6 +67,18 @@
     }
   },
   "live_eval": {
+    "ollama_llama3.2": {
+      "measured": true,
+      "source": "results/live_eval.json",
+      "model_recorded": "ollama",
+      "model": "llama3.2:latest",
+      "n_tasks": 50,
+      "task_success_rate": 0.76,
+      "tool_call_accuracy": 0.84,
+      "average_latency_s": 16.2763,
+      "estimated_token_cost_usd": 0.0,
+      "search": "DuckDuckGo fallback; no Tavily key"
+    },
     "gpt-4o-mini": {
       "measured": false,
       "reason": "not yet measured; requires OPENAI_API_KEY"

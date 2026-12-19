@@ -25,8 +25,15 @@ python -m research_agent.eval
 measure the harness, tools, and mock planner. They are not gpt-4o-mini or
 Gemini scores.
 
-The live command needs a real provider key. If `OPENAI_API_KEY` is missing,
-the runner writes `results/live_eval.json` with `measured: false` and exits.
+The live command needs a configured provider. A local Ollama run does not need
+`OPENAI_API_KEY`. If a live OpenAI run is requested and `OPENAI_API_KEY` is
+missing, the runner writes `results/live_eval.json` with `measured: false` and
+exits.
+
+The current `results/live_eval.json` is a measured local Ollama run with
+`llama3.2:latest`: 76.0% task success, 84.0% tool-call accuracy, 16.2763 s
+average latency, and $0.00 estimated cost. Search used DuckDuckGo because no
+Tavily key was set.
 
 ## Metrics
 
@@ -35,5 +42,5 @@ the runner writes `results/live_eval.json` with `measured: false` and exits.
 - average latency: wall clock per task
 - estimated token cost: tiktoken counts times published list prices
 
-Live model scores stay unmeasured until someone runs the harness with a key.
-Do not copy mock numbers into a live-results table.
+Do not copy mock numbers into a live-results table. gpt-4o-mini and Gemini
+scores stay unmeasured until those runs are actually executed.

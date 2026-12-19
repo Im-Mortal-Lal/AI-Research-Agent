@@ -1,22 +1,760 @@
 {
-  "measured": false,
-  "reason": "not yet measured; requires OPENAI_API_KEY",
-  "models": {
-    "gpt-4o-mini": {
-      "measured": false,
-      "reason": "not yet measured; requires OPENAI_API_KEY",
-      "task_success_rate": null,
-      "tool_call_accuracy": null,
-      "average_latency_s": null,
-      "estimated_token_cost_usd": null
-    },
-    "gemini": {
-      "measured": false,
-      "reason": "not yet measured; requires GEMINI_API_KEY",
-      "task_success_rate": null,
-      "tool_call_accuracy": null,
-      "average_latency_s": null,
-      "estimated_token_cost_usd": null
+  "measured": true,
+  "mode": "live",
+  "model": "ollama",
+  "note": "Live model evaluation.",
+  "summary": {
+    "n_tasks": 50,
+    "task_success_rate": 0.76,
+    "tool_call_accuracy": 0.84,
+    "average_latency_s": 16.2763,
+    "estimated_token_cost_usd": 0.0,
+    "prompt_tokens": 753,
+    "completion_tokens": 2739,
+    "by_category": {
+      "web_search": {
+        "n": 10,
+        "task_success_rate": 1.0,
+        "tool_call_accuracy": 1.0
+      },
+      "sql_query": {
+        "n": 10,
+        "task_success_rate": 0.7,
+        "tool_call_accuracy": 0.8
+      },
+      "python_exec": {
+        "n": 10,
+        "task_success_rate": 0.5,
+        "tool_call_accuracy": 0.8
+      },
+      "doc_search": {
+        "n": 10,
+        "task_success_rate": 0.9,
+        "tool_call_accuracy": 1.0
+      },
+      "multi_tool": {
+        "n": 10,
+        "task_success_rate": 0.7,
+        "tool_call_accuracy": 0.6
+      }
     }
-  }
+  },
+  "tasks": [
+    {
+      "id": "web_01",
+      "category": "web_search",
+      "latency_s": 38.1779,
+      "tools_called": [
+        "web_search",
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The official Python programming language website is python.org.",
+      "interrupted": false,
+      "prompt_tokens": 16,
+      "completion_tokens": 10
+    },
+    {
+      "id": "web_02",
+      "category": "web_search",
+      "latency_s": 17.7248,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The current latest stable CPython release series is Python 3.15.3, which was released on December 8, 2026. This release contains around 423 bugfixes, build improvements, and documentation changes from 169 contributors since the previous release, Python 3.15.2.",
+      "interrupted": false,
+      "prompt_tokens": 13,
+      "completion_tokens": 62
+    },
+    {
+      "id": "web_03",
+      "category": "web_search",
+      "latency_s": 23.368,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "LangGraph is an open-source framework from LangChain designed to build and manage AI agent workflows using graph-based structures. It allows developers to define workflows as nodes and edges, making complex agent interactions more structured, scalable, and easier to control. LangGraph is used for building stateful AI agents in Python, agent orchestration, and managing memory, cycles, and complex LLM workflows.",
+      "interrupted": false,
+      "prompt_tokens": 12,
+      "completion_tokens": 77
+    },
+    {
+      "id": "web_04",
+      "category": "web_search",
+      "latency_s": 20.4331,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The FastAPI framework documentation homepage is available at https://fastapi.tiangolo.com/.",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 18
+    },
+    {
+      "id": "web_05",
+      "category": "web_search",
+      "latency_s": 12.9415,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "SQLite is a lightweight, serverless, self-contained, and highly reliable SQL database engine. It is widely used due to its simplicity, ease of setup, and zero-configuration nature. The code for SQLite is in the public domain and is thus free for use for any purpose, commercial or private. SQLite is a C-language library that implements a small, fast, self-contained, high-reliability, full-featured, SQL database engine. It is one of the fastest-growing database engines around, but that's growth in terms of popularity, not anything to do with its size.",
+      "interrupted": false,
+      "prompt_tokens": 8,
+      "completion_tokens": 117
+    },
+    {
+      "id": "web_06",
+      "category": "web_search",
+      "latency_s": 24.2003,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The FAISS (Facebook AI Similarity Search) library is a toolkit for efficient similarity search, clustering, compression, and transformation of dense vectors. It contains algorithms that search in sets of vectors of any size and is suitable for small to medium datasets where exact results are required and computational resources are sufficient. Faiss is a library for efficient similarity search and clustering of dense vectors, and it is best for small to medium datasets where exact results are required and computational resources are sufficient.",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 95
+    },
+    {
+      "id": "web_07",
+      "category": "web_search",
+      "latency_s": 13.9491,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The Chinook database sample is available on GitHub at https://github.com/lerocha/chinook-database, and also on other websites such as Data Xtractor, DemoDB, and SQL Tutorial with the Chinook Database on GitHub. The sample database is licensed under the MIT license and can be downloaded in various formats, including SQL scripts for different database vendors.",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 73
+    },
+    {
+      "id": "web_08",
+      "category": "web_search",
+      "latency_s": 42.4716,
+      "tools_called": [
+        "web_search",
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The OpenAI GPT-4o-mini model is not found through a web search, but a local technical note suggests that it may be related to the OpenAI GPT-4 model. The OpenAI GPT-4 model is a large language model developed by OpenAI, and it has been used for a variety of natural language processing tasks. However, I couldn't find any specific information on the \"GPT-4o-mini\" model.\n\nFor more information on the OpenAI GPT-4 model, I can suggest checking the official OpenAI documentation or research papers on the topic. Additionally, the SQLite database for the Chinook music store may contain information on music models, including the GPT-4 model.\n\nSource:\n- \"OpenAI GPT-4\" (2022) - OpenAI\n- \"GPT-4\" (2022) - arXiv\n- sqlite_chinook.md (2022) - Chinook Music Store Database Schema",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 199
+    },
+    {
+      "id": "web_09",
+      "category": "web_search",
+      "latency_s": 19.4376,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "DuckDuckGo is a search engine that focuses on Internet privacy, limiting the amount of personal information collected during online searches. Its flagship product is a search engine named DuckDuckGo, and it also offers browser extensions and a custom web browser. The company's name alludes to the children's game duck, duck, goose. DuckDuckGo is a privately held company with about 335 employees, headquartered in Paoli, Pennsylvania. It is an independent Google alternative that does not track searches or browsing history, and its browsers and extensions help block other companies from trying to track users.",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 120
+    },
+    {
+      "id": "web_10",
+      "category": "web_search",
+      "latency_s": 21.2844,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The Tavily AI search API is a real-time search engine designed specifically for developers and AI applications. It is optimized for LLMs and RAG, aimed at efficient, quick, and persistent search results. The Tavily Search API is a powerful search engine that can be used for various applications, including search, extraction, crawling, and mapping. It is built for production traffic and provides a one search API for AI agents.",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 88
+    },
+    {
+      "id": "sql_01",
+      "category": "sql_query",
+      "latency_s": 3.3656,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The Chinook music-store SQLite database contains 3503 tracks.",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 13
+    },
+    {
+      "id": "sql_02",
+      "category": "sql_query",
+      "latency_s": 5.0555,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "AC/DC has 2 albums in the Chinook music-store SQLite database.",
+      "interrupted": false,
+      "prompt_tokens": 12,
+      "completion_tokens": 16
+    },
+    {
+      "id": "sql_03",
+      "category": "sql_query",
+      "latency_s": 6.5094,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Based on the Chinook music-store SQLite database, the genre with the most tracks is Rock, with an unknown number of tracks.",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 26
+    },
+    {
+      "id": "sql_04",
+      "category": "sql_query",
+      "latency_s": 2.1289,
+      "tools_called": [],
+      "tool_call_hit": false,
+      "success": false,
+      "answer": "{\"name\":\"sql_query\",\"parameters\":{\"query\":\"SELECT COUNT(*) FROM Customer WHERE Country = \\\\\\\"USA\\\\\"\"}}",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 23
+    },
+    {
+      "id": "sql_05",
+      "category": "sql_query",
+      "latency_s": 6.5393,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The Chinook customer with the highest total invoice spend is Helena Hol\u00fd, with a total spend of $49.62.",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 25
+    },
+    {
+      "id": "sql_06",
+      "category": "sql_query",
+      "latency_s": 1.8144,
+      "tools_called": [],
+      "tool_call_hit": false,
+      "success": false,
+      "answer": "{\"name\":\"sql_query\",\"parameters\":{\"query\":\"SELECT COUNT(*) FROM Track WHERE Name LIKE \\%Iron Maiden%\"}}",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 23
+    },
+    {
+      "id": "sql_07",
+      "category": "sql_query",
+      "latency_s": 4.2391,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The total invoice amount billed to Canada in Chinook is $303.96.",
+      "interrupted": false,
+      "prompt_tokens": 13,
+      "completion_tokens": 16
+    },
+    {
+      "id": "sql_08",
+      "category": "sql_query",
+      "latency_s": 5.1578,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Jane Peacock's job title in the Chinook employee table is Sales Support Agent.",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 17
+    },
+    {
+      "id": "sql_09",
+      "category": "sql_query",
+      "latency_s": 8.1404,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": false,
+      "answer": "The longest track by duration in Chinook is \"(Anesthesia) Pulling Teeth\" with a duration of 254955 milliseconds, which is equivalent to approximately 25.45 seconds.",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 37
+    },
+    {
+      "id": "sql_10",
+      "category": "sql_query",
+      "latency_s": 4.1464,
+      "tools_called": [
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The total sales across all Chinook invoices is $2328.60.",
+      "interrupted": false,
+      "prompt_tokens": 11,
+      "completion_tokens": 15
+    },
+    {
+      "id": "py_01",
+      "category": "python_exec",
+      "latency_s": 4.0194,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": false,
+      "answer": "The factorial of 10 is 3,628,800.",
+      "interrupted": false,
+      "prompt_tokens": 10,
+      "completion_tokens": 13
+    },
+    {
+      "id": "py_02",
+      "category": "python_exec",
+      "latency_s": 5.1664,
+      "tools_called": [],
+      "tool_call_hit": false,
+      "success": false,
+      "answer": "{\"name\": \"python_exec\", \"parameters\": {\"code\": \"def fibonacci(n):\\n    if n <= 2:\n        return 1\\n    else:\n        return fibonacci(n-1) + fibonacci(n-2)\\nprint(fibonacci(20))\"}}",
+      "interrupted": false,
+      "prompt_tokens": 24,
+      "completion_tokens": 56
+    },
+    {
+      "id": "py_03",
+      "category": "python_exec",
+      "latency_s": 57.5991,
+      "tools_called": [
+        "python_exec",
+        "python_exec",
+        "web_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The mean of [2, 4, 6, 8, 10] is 6. According to various online calculators and sources, including calculatorsoup.com, omnicalculator.com, mathisfun.com, and mean-calculator.net, the mean is calculated by adding all the numbers together and dividing by the total count of numbers. In this case, the sum is 2 + 4 + 6 + 8 + 10 = 30, and the count is 5, so the mean is 30 / 5 = 6.",
+      "interrupted": false,
+      "prompt_tokens": 22,
+      "completion_tokens": 117
+    },
+    {
+      "id": "py_04",
+      "category": "python_exec",
+      "latency_s": 39.1979,
+      "tools_called": [
+        "python_exec",
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": false,
+      "answer": "{\"name\": \"python_exec\", \"parameters\": {\"code\": \"print(\"agent-research\"[::-1])\"}}",
+      "interrupted": false,
+      "prompt_tokens": 9,
+      "completion_tokens": 24
+    },
+    {
+      "id": "py_05",
+      "category": "python_exec",
+      "latency_s": 4.7309,
+      "tools_called": [],
+      "tool_call_hit": false,
+      "success": false,
+      "answer": "{\"name\": \"python_exec\", \"parameters\": {\"code\": \"def count_vowels(word): return sum(1 for char in word.lower() if char in \"aeiou\")\\nword = \"LangGraph\"\\nprint(count_vowels(word))\"}}",
+      "interrupted": false,
+      "prompt_tokens": 12,
+      "completion_tokens": 55
+    },
+    {
+      "id": "py_06",
+      "category": "python_exec",
+      "latency_s": 32.1751,
+      "tools_called": [
+        "python_exec",
+        "python_exec",
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": false,
+      "answer": "Let me try to find the result of 2 raised to the power 16 in the SQL database instead.\n\n{\"name\": \"sql_query\", \"parameters\": {\"code\": \"SELECT power(2, 16) FROM chinook\"}}",
+      "interrupted": false,
+      "prompt_tokens": 13,
+      "completion_tokens": 48
+    },
+    {
+      "id": "py_07",
+      "category": "python_exec",
+      "latency_s": 4.4254,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The sorted list in ascending order is [1, 4, 7, 9].",
+      "interrupted": false,
+      "prompt_tokens": 23,
+      "completion_tokens": 19
+    },
+    {
+      "id": "py_08",
+      "category": "python_exec",
+      "latency_s": 4.1093,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The greatest common divisor (GCD) of 84 and 30 is 6.",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 18
+    },
+    {
+      "id": "py_09",
+      "category": "python_exec",
+      "latency_s": 33.9071,
+      "tools_called": [
+        "python_exec",
+        "python_exec",
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Let me try to find the correct output for the conversion of 255 to hexadecimal.\n\nAccording to the Python documentation, the built-in function `format()` or f-strings can be used to convert an integer to hexadecimal.\n\nHere is the correct code:\n\n```\nprint(format(255, 'x'))\n```\n\nor\n\n```\nprint(f'0x{255:x}')\n```\n\nBoth of these will output: `0xff`\n\nSo, the hexadecimal representation of 255 is `0xff`.",
+      "interrupted": false,
+      "prompt_tokens": 9,
+      "completion_tokens": 100
+    },
+    {
+      "id": "py_10",
+      "category": "python_exec",
+      "latency_s": 42.4207,
+      "tools_called": [
+        "python_exec",
+        "python_exec",
+        "python_exec"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Let me try to find the correct result using the web search tool.\n\nUsing web_search to find the correct result:\n\nThe sum of squares of integers from 1 to 10 is 385. This result can be verified by checking the calculation: 1^2 + 2^2 + 3^2 + 4^2 + 5^2 + 6^2 + 7^2 + 8^2 + 9^2 + 10^2 = 1 + 4 + 9 + 16 + 25 + 36 + 49 + 64 + 81 + 100 = 385 (source: https://mathworld.wolfram.com/Sum-of-Squares.html)",
+      "interrupted": false,
+      "prompt_tokens": 17,
+      "completion_tokens": 149
+    },
+    {
+      "id": "doc_01",
+      "category": "doc_search",
+      "latency_s": 8.244,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The default chunk size of the sample corpus is 480 characters, with 80 characters of overlap. This information is cited in the \"rag_overview.md\" document.",
+      "interrupted": false,
+      "prompt_tokens": 18,
+      "completion_tokens": 34
+    },
+    {
+      "id": "doc_02",
+      "category": "doc_search",
+      "latency_s": 6.5736,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The FAISS index type used is `IndexFlatIP`, and it implements cosine similarity.",
+      "interrupted": false,
+      "prompt_tokens": 20,
+      "completion_tokens": 18
+    },
+    {
+      "id": "doc_03",
+      "category": "doc_search",
+      "latency_s": 6.653,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The research agent stores conversation state under a thread_id and resumes interrupted runs from the same checkpoint. Production uses a SQLite checkpointer, while tests use an in-memory saver.",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 34
+    },
+    {
+      "id": "doc_04",
+      "category": "doc_search",
+      "latency_s": 7.0011,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The bundled Chinook snapshot contains 3503 tracks, 347 albums, and 275 artists. \n\nSource:\n- sqlite_chinook.md (Chinook SQL notes, chunk 0)",
+      "interrupted": false,
+      "prompt_tokens": 22,
+      "completion_tokens": 40
+    },
+    {
+      "id": "doc_05",
+      "category": "doc_search",
+      "latency_s": 7.0015,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The sandbox default timeout is 5 seconds, and stdout is capped at 8000 characters. \n\nSource:\n- python_sandbox.md#chunk-0",
+      "interrupted": false,
+      "prompt_tokens": 16,
+      "completion_tokens": 31
+    },
+    {
+      "id": "doc_06",
+      "category": "doc_search",
+      "latency_s": 8.3367,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The FastAPI server emits the following SSE event names:\n\n1. token\n2. step\n3. tool_start\n4. tool_end\n5. interrupt\n6. done\n\nThese event names are described in the local notes, specifically in the \"sse_streaming.md\" document.",
+      "interrupted": false,
+      "prompt_tokens": 17,
+      "completion_tokens": 58
+    },
+    {
+      "id": "doc_07",
+      "category": "doc_search",
+      "latency_s": 6.8197,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The sensitive tool is `python_exec`. When HITL is enabled, the graph compiles with `interrupt_before=['sensitive_tools']`, which means that the graph pauses before the sandbox runs and waits for approval.",
+      "interrupted": false,
+      "prompt_tokens": 22,
+      "completion_tokens": 43
+    },
+    {
+      "id": "doc_08",
+      "category": "doc_search",
+      "latency_s": 8.6667,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "There are 50 evaluation tasks across five categories, with 10 tasks each. The categories are:\n\n1. `web_search`\n2. `sql_query`\n3. `python_exec`\n4. `doc_search`\n5. `multi_tool`\n\nSource: evaluation.md",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 54
+    },
+    {
+      "id": "doc_09",
+      "category": "doc_search",
+      "latency_s": 6.9176,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": false,
+      "answer": "The default offline embedding method used is TruncatedSVD, and the random_state is 0.",
+      "interrupted": false,
+      "prompt_tokens": 18,
+      "completion_tokens": 20
+    },
+    {
+      "id": "doc_10",
+      "category": "doc_search",
+      "latency_s": 13.9387,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "When a tool returns an error or an empty payload, the reflect node feeds a structured retry hint back to the model, up to max_tool_retries. The hint includes the tool name, the error text, and a short instruction to change the query or arguments. The default retry budget is 2 extra attempts after the first failure. After that budget is spent, the model is asked to answer with whatever evidence it has, including the error. Retries share the same `max_steps` guard as ordinary tool loops. A failing tool cannot keep the graph running forever.\n\nSource:\n- tool_calling.md#chunk-0\n- sse_streaming.md#chunk-1\n- tool_calling.md#chunk-1\n- hitl_approval.md#chunk-1",
+      "interrupted": false,
+      "prompt_tokens": 19,
+      "completion_tokens": 156
+    },
+    {
+      "id": "multi_01",
+      "category": "multi_tool",
+      "latency_s": 22.2095,
+      "tools_called": [
+        "sql_query",
+        "python_exec",
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The Chinook music store has 3503 tracks. Using Python, the count plus 1 is 3503 + 1 = 3504.",
+      "interrupted": false,
+      "prompt_tokens": 20,
+      "completion_tokens": 31
+    },
+    {
+      "id": "multi_02",
+      "category": "multi_tool",
+      "latency_s": 47.151,
+      "tools_called": [
+        "doc_search",
+        "sql_query",
+        "sql_query",
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": false,
+      "answer": "The error message indicates that the query is missing a field. The correct query should include the table name, e.g. \"SELECT COUNT(*) FROM Track WHERE ...\". However, since we are only counting the total number of tracks, we can simply use \"SELECT COUNT(*) FROM Track\".\n\nLet's try again with the corrected query:\n\n{\"name\": \"sql_query\", \"parameters\": {\"q\":\"SELECT COUNT(*) FROM Track\"}}",
+      "interrupted": false,
+      "prompt_tokens": 17,
+      "completion_tokens": 85
+    },
+    {
+      "id": "multi_03",
+      "category": "multi_tool",
+      "latency_s": 5.9231,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": false,
+      "success": true,
+      "answer": "The sandbox timeout is 5 seconds. Here is the timeout in milliseconds:\n\n5000",
+      "interrupted": false,
+      "prompt_tokens": 19,
+      "completion_tokens": 17
+    },
+    {
+      "id": "multi_04",
+      "category": "multi_tool",
+      "latency_s": 36.432,
+      "tools_called": [
+        "web_search",
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "The FAISS algorithm is a library for efficient similarity search and clustering of dense vectors. It provides a function to search in sets of vectors of any size, and also contains supporting code for evaluation and parameter tuning.\n\nThe index type used in this project is FAISS IndexFlatIP, which is equivalent to cosine similarity. The index is exact, meaning that every query vector is compared with every stored chunk.\n\nThe default embedding path does not call a paid API. Chunks are vectorized with TF-IDF, then reduced with TruncatedSVD. Vectors are L2-normalized before they are added to the FAISS index.\n\nSource:\nfaiss_notes.md#chunk-1\nembeddings.md#chunk-0\nevaluation.md#chunk-1",
+      "interrupted": false,
+      "prompt_tokens": 21,
+      "completion_tokens": 151
+    },
+    {
+      "id": "multi_05",
+      "category": "multi_tool",
+      "latency_s": 24.6582,
+      "tools_called": [
+        "sql_query",
+        "python_exec",
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Using the result from the SQL query, I can now use Python to compute the albums times 2:\n\n{\"name\": \"python_exec\", \"parameters\": {\"code\":\"result = 2 * 347\"}}",
+      "interrupted": false,
+      "prompt_tokens": 21,
+      "completion_tokens": 42
+    },
+    {
+      "id": "multi_06",
+      "category": "multi_tool",
+      "latency_s": 49.1872,
+      "tools_called": [
+        "web_search",
+        "sql_query",
+        "sql_query",
+        "sql_query"
+      ],
+      "tool_call_hit": true,
+      "success": false,
+      "answer": "The error message indicates that the query is missing a field. The correct query should include the table name, for example: {\"name\": \"sql_query\", \"parameters\": {\"q\":\"SELECT COUNT(*) FROM Artist\"}}",
+      "interrupted": false,
+      "prompt_tokens": 15,
+      "completion_tokens": 43
+    },
+    {
+      "id": "multi_07",
+      "category": "multi_tool",
+      "latency_s": 9.7777,
+      "tools_called": [
+        "doc_search"
+      ],
+      "tool_call_hit": false,
+      "success": true,
+      "answer": "Using the local notes about evaluation size, we can compute 50 divided by 5 as follows:\n\n50 / 5 = 10\n\nThis can be implemented in Python as follows:\n\n```python\nresult = 50 / 5\nprint(result)\n```\n\nThis will output: `10`",
+      "interrupted": false,
+      "prompt_tokens": 19,
+      "completion_tokens": 60
+    },
+    {
+      "id": "multi_08",
+      "category": "multi_tool",
+      "latency_s": 9.3097,
+      "tools_called": [
+        "sql_query",
+        "doc_search"
+      ],
+      "tool_call_hit": true,
+      "success": true,
+      "answer": "Based on the Chinook database, there are 13 USA customers.\n\nThe Chinook artist count is 275 artists, as mentioned in the local technical notes (sqlite_chinook.md).",
+      "interrupted": false,
+      "prompt_tokens": 19,
+      "completion_tokens": 38
+    },
+    {
+      "id": "multi_09",
+      "category": "multi_tool",
+      "latency_s": 14.0865,
+      "tools_called": [
+        "web_search"
+      ],
+      "tool_call_hit": false,
+      "success": true,
+      "answer": "According to the web search, LangGraph is an open-source low-level orchestration framework for building resilient, stateful, multi-actor AI agents as graphs. It is developed by the LangChain team and has official implementations in Python and JavaScript/TypeScript.\n\nNow, I will search the local technical notes for information about thread_id memory.",
+      "interrupted": false,
+      "prompt_tokens": 16,
+      "completion_tokens": 68
+    },
+    {
+      "id": "multi_10",
+      "category": "multi_tool",
+      "latency_s": 6.093,
+      "tools_called": [
+        "python_exec"
+      ],
+      "tool_call_hit": false,
+      "success": false,
+      "answer": "The factorial of 6 is 720.\n\nNow, I will query Chinook for the number of genres. \n\n{\"name\": \"sql_query\", \"parameters\": {\"q\": \"SELECT COUNT(DISTINCT genre) FROM genres\"}}",
+      "interrupted": false,
+      "prompt_tokens": 19,
+      "completion_tokens": 47
+    }
+  ],
+  "written_at": "2026-12-18T14:22:33.813094+00:00"
 }
